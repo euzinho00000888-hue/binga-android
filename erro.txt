@@ -1,0 +1,883 @@
+build	Compilar APK	﻿2026-12-07T23:22:30.3196414Z ##[group]Run buildozer -v android debug
+build	Compilar APK	2026-12-07T23:22:30.3196983Z ^[[36;1mbuildozer -v android debug^[[0m
+build	Compilar APK	2026-12-07T23:22:30.3280489Z shell: /usr/bin/bash -e {0}
+build	Compilar APK	2026-12-07T23:22:30.3280906Z env:
+build	Compilar APK	2026-12-07T23:22:30.3281511Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+build	Compilar APK	2026-12-07T23:22:30.3282466Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+build	Compilar APK	2026-12-07T23:22:30.3283617Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build	Compilar APK	2026-12-07T23:22:30.3284632Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build	Compilar APK	2026-12-07T23:22:30.3285500Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build	Compilar APK	2026-12-07T23:22:30.3286467Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+build	Compilar APK	2026-12-07T23:22:30.3287466Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Compilar APK	2026-12-07T23:22:30.3288606Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Compilar APK	2026-12-07T23:22:30.3289579Z ##[endgroup]
+build	Compilar APK	2026-12-07T23:22:30.6555527Z Cloning into 'python-for-android'...
+build	Compilar APK	2026-12-07T23:22:58.7735410Z Loading package information...                                                  
+build	Compilar APK	2026-12-07T23:22:58.8273938Z Loading local repository...                                                     
+build	Compilar APK	2026-12-07T23:22:58.8293747Z [                                       ] 3% Loading local repository...        
+build	Compilar APK	2026-12-07T23:23:00.4355051Z [                                       ] 3% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.1275456Z [=                                      ] 3% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.2460396Z [=                                      ] 4% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.2920759Z [=                                      ] 5% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.3579478Z [==                                     ] 5% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.4284431Z [==                                     ] 6% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.5786971Z [==                                     ] 7% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.6097456Z [===                                    ] 8% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:01.6131058Z [===                                    ] 8% Computing updates...               
+build	Compilar APK	2026-12-07T23:23:01.6163468Z [===                                    ] 10% Computing updates...              
+build	Compilar APK	2026-12-07T23:23:01.6164541Z License android-sdk-license:
+build	Compilar APK	2026-12-07T23:23:01.6165600Z ---------------------------------------
+build	Compilar APK	2026-12-07T23:23:01.6168533Z Terms and Conditions
+build	Compilar APK	2026-12-07T23:23:01.6168793Z 
+build	Compilar APK	2026-12-07T23:23:01.6169089Z This is the Android Software Development Kit License Agreement
+build	Compilar APK	2026-12-07T23:23:01.6169574Z 
+build	Compilar APK	2026-12-07T23:23:01.6169737Z 1. Introduction
+build	Compilar APK	2026-12-07T23:23:01.6169954Z 
+build	Compilar APK	2026-12-07T23:23:01.6172184Z 1.1 The Android Software Development Kit (referred to in the License Agreement as the "SDK" and specifically including the Android system files, packaged APIs, and Google APIs add-ons) is licensed to you subject to the terms of the License Agreement. The License Agreement forms a legally binding contract between you and Google in relation to your use of the SDK.
+build	Compilar APK	2026-12-07T23:23:01.6174920Z 
+build	Compilar APK	2026-12-07T23:23:01.6176334Z 1.2 "Android" means the Android software stack for devices, as made available under the Android Open Source Project, which is located at the following URL: http://source.android.com/, as updated from time to time.
+build	Compilar APK	2026-12-07T23:23:01.6177776Z 
+build	Compilar APK	2026-12-07T23:23:01.6180047Z 1.3 A "compatible implementation" means any Android device that (i) complies with the Android Compatibility Definition document, which can be found at the Android compatibility website (http://source.android.com/compatibility) and which may be updated from time to time; and (ii) successfully passes the Android Compatibility Test Suite (CTS).
+build	Compilar APK	2026-12-07T23:23:01.6182395Z 
+build	Compilar APK	2026-12-07T23:23:01.6183443Z 1.4 "Google" means Google Inc., a Delaware corporation with principal place of business at 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States.
+build	Compilar APK	2026-12-07T23:23:01.6184966Z 
+build	Compilar APK	2026-12-07T23:23:01.6184976Z 
+build	Compilar APK	2026-12-07T23:23:01.6185164Z 2. Accepting the License Agreement
+build	Compilar APK	2026-12-07T23:23:01.6185487Z 
+build	Compilar APK	2026-12-07T23:23:01.6186227Z 2.1 In order to use the SDK, you must first agree to the License Agreement. You may not use the SDK if you do not accept the License Agreement.
+build	Compilar APK	2026-12-07T23:23:01.6187153Z 
+build	Compilar APK	2026-12-07T23:23:01.6187539Z 2.2 By clicking to accept, you hereby agree to the terms of the License Agreement.
+build	Compilar APK	2026-12-07T23:23:01.6188117Z 
+build	Compilar APK	2026-12-07T23:23:01.6189558Z 2.3 You may not use the SDK and may not accept the License Agreement if you are a person barred from receiving the SDK under the laws of the United States or other countries, including the country in which you are resident or from which you use the SDK.
+build	Compilar APK	2026-12-07T23:23:01.6191191Z 
+build	Compilar APK	2026-12-07T23:23:01.6193513Z 2.4 If you are agreeing to be bound by the License Agreement on behalf of your employer or other entity, you represent and warrant that you have full legal authority to bind your employer or such entity to the License Agreement. If you do not have the requisite authority, you may not accept the License Agreement or use the SDK on behalf of your employer or other entity.
+build	Compilar APK	2026-12-07T23:23:01.6195882Z 
+build	Compilar APK	2026-12-07T23:23:01.6195896Z 
+build	Compilar APK	2026-12-07T23:23:01.6196073Z 3. SDK License from Google
+build	Compilar APK	2026-12-07T23:23:01.6196349Z 
+build	Compilar APK	2026-12-07T23:23:01.6197881Z 3.1 Subject to the terms of the License Agreement, Google grants you a limited, worldwide, royalty-free, non-assignable, non-exclusive, and non-sublicensable license to use the SDK solely to develop applications for compatible implementations of Android.
+build	Compilar APK	2026-12-07T23:23:01.6199586Z 
+build	Compilar APK	2026-12-07T23:23:01.6201636Z 3.2 You may not use this SDK to develop applications for other platforms (including non-compatible implementations of Android) or to develop another SDK. You are of course free to develop applications for other platforms, including non-compatible implementations of Android, provided that this SDK is not used for that purpose.
+build	Compilar APK	2026-12-07T23:23:01.6204263Z 
+build	Compilar APK	2026-12-07T23:23:01.6206613Z 3.3 You agree that Google or third parties own all legal right, title and interest in and to the SDK, including any Intellectual Property Rights that subsist in the SDK. "Intellectual Property Rights" means any and all rights under patent law, copyright law, trade secret law, trademark law, and any and all other proprietary rights. Google reserves all rights not expressly granted to you.
+build	Compilar APK	2026-12-07T23:23:01.6209126Z 
+build	Compilar APK	2026-12-07T23:23:01.6211160Z 3.4 You may not use the SDK for any purpose not expressly permitted by the License Agreement. Except to the extent required by applicable third party licenses, you may not copy (except for backup purposes), modify, adapt, redistribute, decompile, reverse engineer, disassemble, or create derivative works of the SDK or any part of the SDK.
+build	Compilar APK	2026-12-07T23:23:01.6213474Z 
+build	Compilar APK	2026-12-07T23:23:01.6214664Z 3.5 Use, reproduction and distribution of components of the SDK licensed under an open source software license are governed solely by the terms of that open source software license and not the License Agreement.
+build	Compilar APK	2026-12-07T23:23:01.6216056Z 
+build	Compilar APK	2026-12-07T23:23:01.6218537Z 3.6 You agree that the form and nature of the SDK that Google provides may change without prior notice to you and that future versions of the SDK may be incompatible with applications developed on previous versions of the SDK. You agree that Google may stop (permanently or temporarily) providing the SDK (or any features within the SDK) to you or to users generally at Google's sole discretion, without prior notice to you.
+build	Compilar APK	2026-12-07T23:23:01.6221157Z 
+build	Compilar APK	2026-12-07T23:23:01.6222115Z 3.7 Nothing in the License Agreement gives you a right to use any of Google's trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+build	Compilar APK	2026-12-07T23:23:01.6223379Z 
+build	Compilar APK	2026-12-07T23:23:01.6224419Z 3.8 You agree that you will not remove, obscure, or alter any proprietary rights notices (including copyright and trademark notices) that may be affixed to or contained within the SDK.
+build	Compilar APK	2026-12-07T23:23:01.6225867Z 
+build	Compilar APK	2026-12-07T23:23:01.6225877Z 
+build	Compilar APK	2026-12-07T23:23:01.6226028Z 4. Use of the SDK by You
+build	Compilar APK	2026-12-07T23:23:01.6226289Z 
+build	Compilar APK	2026-12-07T23:23:01.6227806Z 4.1 Google agrees that it obtains no right, title or interest from you (or your licensors) under the License Agreement in or to any software applications that you develop using the SDK, including any intellectual property rights that subsist in those applications.
+build	Compilar APK	2026-12-07T23:23:01.6229510Z 
+build	Compilar APK	2026-12-07T23:23:01.6231587Z 4.2 You agree to use the SDK and write applications only for purposes that are permitted by (a) the License Agreement and (b) any applicable law, regulation or generally accepted practices or guidelines in the relevant jurisdictions (including any laws regarding the export of data or software to and from the United States or other relevant countries).
+build	Compilar APK	2026-12-07T23:23:01.6233976Z 
+build	Compilar APK	2026-12-07T23:23:01.6238656Z 4.3 You agree that if you use the SDK to develop applications for general public users, you will protect the privacy and legal rights of those users. If the users provide you with user names, passwords, or other login information or personal information, you must make the users aware that the information will be available to your application, and you must provide legally adequate privacy notice and protection for those users. If your application stores personal or sensitive information provided by users, it must do so securely. If the user provides your application with Google Account information, your application may only use that information to access the user's Google Account when, and for the limited purposes for which, the user has given you permission to do so.
+build	Compilar APK	2026-12-07T23:23:01.6243848Z 
+build	Compilar APK	2026-12-07T23:23:01.6245964Z 4.4 You agree that you will not engage in any activity with the SDK, including the development or distribution of an application, that interferes with, disrupts, damages, or accesses in an unauthorized manner the servers, networks, or other properties or services of any third party including, but not limited to, Google or any mobile communications carrier.
+build	Compilar APK	2026-12-07T23:23:01.6248233Z 
+build	Compilar APK	2026-12-07T23:23:01.6250241Z 4.5 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any data, content, or resources that you create, transmit or display through Android and/or applications for Android, and for the consequences of your actions (including any loss or damage which Google may suffer) by doing so.
+build	Compilar APK	2026-12-07T23:23:01.6252446Z 
+build	Compilar APK	2026-12-07T23:23:01.6254971Z 4.6 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any breach of your obligations under the License Agreement, any applicable third party contract or Terms of Service, or any applicable law or regulation, and for the consequences (including any loss or damage which Google or any third party may suffer) of any such breach.
+build	Compilar APK	2026-12-07T23:23:01.6257459Z 
+build	Compilar APK	2026-12-07T23:23:01.6257646Z 5. Your Developer Credentials
+build	Compilar APK	2026-12-07T23:23:01.6257933Z 
+build	Compilar APK	2026-12-07T23:23:01.6259611Z 5.1 You agree that you are responsible for maintaining the confidentiality of any developer credentials that may be issued to you by Google or which you may choose yourself and that you will be solely responsible for all applications that are developed under your developer credentials.
+build	Compilar APK	2026-12-07T23:23:01.6261571Z 
+build	Compilar APK	2026-12-07T23:23:01.6261740Z 6. Privacy and Information
+build	Compilar APK	2026-12-07T23:23:01.6262022Z 
+build	Compilar APK	2026-12-07T23:23:01.6266592Z 6.1 In order to continually innovate and improve the SDK, Google may collect certain usage statistics from the software including but not limited to a unique identifier, associated IP address, version number of the software, and information on which tools and/or services in the SDK are being used and how they are being used. Before any of this information is collected, the SDK will notify you and seek your consent. If you withhold consent, the information will not be collected.
+build	Compilar APK	2026-12-07T23:23:01.6270231Z 
+build	Compilar APK	2026-12-07T23:23:01.6290871Z 6.2 The data collected is examined in the aggregate to improve the SDK and is maintained in accordance with Google's Privacy Policy.
+build	Compilar APK	2026-12-07T23:23:01.6294578Z 
+build	Compilar APK	2026-12-07T23:23:01.6294596Z 
+build	Compilar APK	2026-12-07T23:23:01.6294806Z 7. Third Party Applications
+build	Compilar APK	2026-12-07T23:23:01.6295115Z 
+build	Compilar APK	2026-12-07T23:23:01.6298734Z 7.1 If you use the SDK to run applications developed by a third party or that access data, content or resources provided by a third party, you agree that Google is not responsible for those applications, data, content, or resources. You understand that all data, content or resources which you may access through such third party applications are the sole responsibility of the person from which they originated and that Google is not liable for any loss or damage that you may experience as a result of the use or access of any of those third party applications, data, content, or resources.
+build	Compilar APK	2026-12-07T23:23:01.6302511Z 
+build	Compilar APK	2026-12-07T23:23:01.6305646Z 7.2 You should be aware the data, content, and resources presented to you through such a third party application may be protected by intellectual property rights which are owned by the providers (or by other persons or companies on their behalf). You may not modify, rent, lease, loan, sell, distribute or create derivative works based on these data, content, or resources (either in whole or in part) unless you have been specifically given permission to do so by the relevant owners.
+build	Compilar APK	2026-12-07T23:23:01.6308784Z 
+build	Compilar APK	2026-12-07T23:23:01.6310776Z 7.3 You acknowledge that your use of such third party applications, data, content, or resources may be subject to separate terms between you and the relevant third party. In that case, the License Agreement does not affect your legal relationship with these third parties.
+build	Compilar APK	2026-12-07T23:23:01.6313122Z 
+build	Compilar APK	2026-12-07T23:23:01.6313135Z 
+build	Compilar APK	2026-12-07T23:23:01.6313301Z 8. Using Android APIs
+build	Compilar APK	2026-12-07T23:23:01.6313555Z 
+build	Compilar APK	2026-12-07T23:23:01.6313714Z 8.1 Google Data APIs
+build	Compilar APK	2026-12-07T23:23:01.6313954Z 
+build	Compilar APK	2026-12-07T23:23:01.6316933Z 8.1.1 If you use any API to retrieve data from Google, you acknowledge that the data may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service.
+build	Compilar APK	2026-12-07T23:23:01.6320002Z 
+build	Compilar APK	2026-12-07T23:23:01.6325437Z 8.1.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so. If you use the Android Recognition Service API, documented at the following URL: https://developer.android.com/reference/android/speech/RecognitionService, as updated from time to time, you acknowledge that the use of the API is subject to the Data Processing Addendum for Products where Google is a Data Processor, which is located at the following URL: https://privacy.google.com/businesses/gdprprocessorterms/, as updated from time to time. By clicking to accept, you hereby agree to the terms of the Data Processing Addendum for Products where Google is a Data Processor.
+build	Compilar APK	2026-12-07T23:23:01.6331266Z 
+build	Compilar APK	2026-12-07T23:23:01.6331288Z 
+build	Compilar APK	2026-12-07T23:23:01.6331496Z 9. Terminating the License Agreement
+build	Compilar APK	2026-12-07T23:23:01.6331848Z 
+build	Compilar APK	2026-12-07T23:23:01.6332428Z 9.1 The License Agreement will continue to apply until terminated by either you or Google as set out below.
+build	Compilar APK	2026-12-07T23:23:01.6333386Z 
+build	Compilar APK	2026-12-07T23:23:01.6334140Z 9.2 If you want to terminate the License Agreement, you may do so by ceasing your use of the SDK and any relevant developer credentials.
+build	Compilar APK	2026-12-07T23:23:01.6335082Z 
+build	Compilar APK	2026-12-07T23:23:01.6338910Z 9.3 Google may at any time, terminate the License Agreement with you if: (A) you have breached any provision of the License Agreement; or (B) Google is required to do so by law; or (C) the partner with whom Google offered certain parts of SDK (such as APIs) to you has terminated its relationship with Google or ceased to offer certain parts of the SDK to you; or (D) Google decides to no longer provide the SDK or certain parts of the SDK to users in the country in which you are resident or from which you use the service, or the provision of the SDK or certain SDK services to you by Google is, in Google's sole discretion, no longer commercially viable.
+build	Compilar APK	2026-12-07T23:23:01.6343389Z 
+build	Compilar APK	2026-12-07T23:23:01.6346132Z 9.4 When the License Agreement comes to an end, all of the legal rights, obligations and liabilities that you and Google have benefited from, been subject to (or which have accrued over time whilst the License Agreement has been in force) or which are expressed to continue indefinitely, shall be unaffected by this cessation, and the provisions of paragraph 14.7 shall continue to apply to such rights, obligations and liabilities indefinitely.
+build	Compilar APK	2026-12-07T23:23:01.6349059Z 
+build	Compilar APK	2026-12-07T23:23:01.6349071Z 
+build	Compilar APK	2026-12-07T23:23:01.6349251Z 10. DISCLAIMER OF WARRANTIES
+build	Compilar APK	2026-12-07T23:23:01.6349535Z 
+build	Compilar APK	2026-12-07T23:23:01.6350492Z 10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE SDK IS AT YOUR SOLE RISK AND THAT THE SDK IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+build	Compilar APK	2026-12-07T23:23:01.6351646Z 
+build	Compilar APK	2026-12-07T23:23:01.6353356Z 10.2 YOUR USE OF THE SDK AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SDK IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE.
+build	Compilar APK	2026-12-07T23:23:01.6355456Z 
+build	Compilar APK	2026-12-07T23:23:01.6357035Z 10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+build	Compilar APK	2026-12-07T23:23:01.6358775Z 
+build	Compilar APK	2026-12-07T23:23:01.6358785Z 
+build	Compilar APK	2026-12-07T23:23:01.6358955Z 11. LIMITATION OF LIABILITY
+build	Compilar APK	2026-12-07T23:23:01.6359231Z 
+build	Compilar APK	2026-12-07T23:23:01.6361913Z 11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+build	Compilar APK	2026-12-07T23:23:01.6364907Z 
+build	Compilar APK	2026-12-07T23:23:01.6364919Z 
+build	Compilar APK	2026-12-07T23:23:01.6365086Z 12. Indemnification
+build	Compilar APK	2026-12-07T23:23:01.6365332Z 
+build	Compilar APK	2026-12-07T23:23:01.6369685Z 12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) arising out of or accruing from (a) your use of the SDK, (b) any application you develop on the SDK that infringes any copyright, trademark, trade secret, trade dress, patent or other intellectual property right of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you with the License Agreement.
+build	Compilar APK	2026-12-07T23:23:01.6374487Z 
+build	Compilar APK	2026-12-07T23:23:01.6374501Z 
+build	Compilar APK	2026-12-07T23:23:01.6374691Z 13. Changes to the License Agreement
+build	Compilar APK	2026-12-07T23:23:01.6375039Z 
+build	Compilar APK	2026-12-07T23:23:01.6376413Z 13.1 Google may make changes to the License Agreement as it distributes new versions of the SDK. When these changes are made, Google will make a new version of the License Agreement available on the website where the SDK is made available.
+build	Compilar APK	2026-12-07T23:23:01.6377988Z 
+build	Compilar APK	2026-12-07T23:23:01.6378232Z 
+build	Compilar APK	2026-12-07T23:23:01.6378404Z 14. General Legal Terms
+build	Compilar APK	2026-12-07T23:23:01.6378659Z 
+build	Compilar APK	2026-12-07T23:23:01.6380500Z 14.1 The License Agreement constitutes the whole legal agreement between you and Google and governs your use of the SDK (excluding any services which Google may provide to you under a separate written agreement), and completely replaces any prior agreements between you and Google in relation to the SDK.
+build	Compilar APK	2026-12-07T23:23:01.6382473Z 
+build	Compilar APK	2026-12-07T23:23:01.6384489Z 14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in the License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+build	Compilar APK	2026-12-07T23:23:01.6386542Z 
+build	Compilar APK	2026-12-07T23:23:01.6388612Z 14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of the License Agreement is invalid, then that provision will be removed from the License Agreement without affecting the rest of the License Agreement. The remaining provisions of the License Agreement will continue to be valid and enforceable.
+build	Compilar APK	2026-12-07T23:23:01.6390962Z 
+build	Compilar APK	2026-12-07T23:23:01.6393787Z 14.4 You acknowledge and agree that each member of the group of companies of which Google is the parent shall be third party beneficiaries to the License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of the License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to the License Agreement.
+build	Compilar APK	2026-12-07T23:23:01.6396625Z 
+build	Compilar APK	2026-12-07T23:23:01.6398167Z 14.5 EXPORT RESTRICTIONS. THE SDK IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE SDK. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+build	Compilar APK	2026-12-07T23:23:01.6400126Z 
+build	Compilar APK	2026-12-07T23:23:01.6402169Z 14.6 The rights granted in the License Agreement may not be assigned or transferred by either you or Google without the prior written approval of the other party. Neither you nor Google shall be permitted to delegate their responsibilities or obligations under the License Agreement without the prior written approval of the other party.
+build	Compilar APK	2026-12-07T23:23:01.6404579Z 
+build	Compilar APK	2026-12-07T23:23:01.6407979Z 14.7 The License Agreement, and your relationship with Google under the License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from the License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+build	Compilar APK	2026-12-07T23:23:01.6411607Z 
+build	Compilar APK	2026-12-07T23:23:01.6411625Z 
+build	Compilar APK	2026-12-07T23:23:01.6411791Z January 16, 2019
+build	Compilar APK	2026-12-07T23:23:01.6412198Z ---------------------------------------
+build	Compilar APK	2026-12-07T23:23:01.6824309Z Accept? (y/N): y
+build	Compilar APK	2026-12-07T23:23:01.6863302Z y
+build	Compilar APK	2026-12-07T23:23:01.7596390Z [===                                    ] 10% Installing Android SDK Platform-To
+build	Compilar APK	2026-12-07T23:23:01.7843901Z [===                                    ] 10% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:01.8369284Z [====                                   ] 10% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:01.9395651Z [====                                   ] 11% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.0507359Z [====                                   ] 12% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.0951801Z [=====                                  ] 13% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.1249154Z [=====                                  ] 14% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.1437395Z [=====                                  ] 15% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.1525820Z [======                                 ] 15% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.1704940Z [======                                 ] 16% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.1866632Z [======                                 ] 17% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.1984179Z [=======                                ] 18% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2122733Z [=======                                ] 19% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2171984Z [=======                                ] 20% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2212929Z [========                               ] 20% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2327951Z [========                               ] 21% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2635105Z [========                               ] 22% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2663378Z [=========                              ] 23% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2854168Z [=========                              ] 24% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.2855209Z [=========                              ] 25% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3078598Z [==========                             ] 25% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3113789Z [==========                             ] 26% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3165714Z [==========                             ] 27% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3166926Z [===========                            ] 28% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3202971Z [===========                            ] 29% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3204275Z [===========                            ] 30% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3533827Z [============                           ] 30% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3593474Z [============                           ] 31% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3612450Z [============                           ] 32% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3756662Z [============                           ] 33% Downloading platform-tools_r37.0.3
+build	Compilar APK	2026-12-07T23:23:02.3757404Z [============                           ] 33% Unzipping...                      
+build	Compilar APK	2026-12-07T23:23:02.3758102Z [============                           ] 33% Unzipping... platform-tools/NOTICE
+build	Compilar APK	2026-12-07T23:23:02.4161799Z [=============                          ] 33% Unzipping... platform-tools/NOTICE
+build	Compilar APK	2026-12-07T23:23:02.4165175Z [=============                          ] 33% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.4169572Z [=============                          ] 34% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.4170726Z [=============                          ] 35% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.4172070Z [==============                         ] 35% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.4463697Z [==============                         ] 36% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.4483370Z [==============                         ] 37% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.4686229Z [===============                        ] 38% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.4903500Z [===============                        ] 39% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.5083937Z [===============                        ] 40% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.5135802Z [================                       ] 40% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.5136700Z [================                       ] 41% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.5137984Z [================                       ] 42% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.5138815Z [=================                      ] 43% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.5321964Z [=================                      ] 44% Unzipping... platform-tools/adb   
+build	Compilar APK	2026-12-07T23:23:02.5323314Z [=================                      ] 44% Unzipping... platform-tools/etc1to
+build	Compilar APK	2026-12-07T23:23:02.5324815Z [=================                      ] 45% Unzipping... platform-tools/etc1to
+build	Compilar APK	2026-12-07T23:23:02.5325800Z [=================                      ] 45% Unzipping... platform-tools/fastbo
+build	Compilar APK	2026-12-07T23:23:02.5327356Z [==================                     ] 45% Unzipping... platform-tools/fastbo
+build	Compilar APK	2026-12-07T23:23:02.5684401Z [==================                     ] 46% Unzipping... platform-tools/fastbo
+build	Compilar APK	2026-12-07T23:23:02.5723359Z [==================                     ] 47% Unzipping... platform-tools/fastbo
+build	Compilar APK	2026-12-07T23:23:02.5922614Z [===================                    ] 48% Unzipping... platform-tools/fastbo
+build	Compilar APK	2026-12-07T23:23:02.5923992Z [===================                    ] 48% Unzipping... platform-tools/hprof-
+build	Compilar APK	2026-12-07T23:23:02.6114031Z [===================                    ] 48% Unzipping... platform-tools/lib64/
+build	Compilar APK	2026-12-07T23:23:02.6115461Z [===================                    ] 49% Unzipping... platform-tools/lib64/
+build	Compilar APK	2026-12-07T23:23:02.6116266Z [===================                    ] 49% Unzipping... platform-tools/make_f
+build	Compilar APK	2026-12-07T23:23:02.6124234Z [===================                    ] 50% Unzipping... platform-tools/make_f
+build	Compilar APK	2026-12-07T23:23:02.6125355Z [===================                    ] 50% Unzipping... platform-tools/mke2fs
+build	Compilar APK	2026-12-07T23:23:02.6126771Z [====================                   ] 50% Unzipping... platform-tools/mke2fs
+build	Compilar APK	2026-12-07T23:23:02.6129943Z [====================                   ] 51% Unzipping... platform-tools/mke2fs
+build	Compilar APK	2026-12-07T23:23:02.6131293Z [====================                   ] 51% Unzipping... platform-tools/source
+build	Compilar APK	2026-12-07T23:23:02.6132247Z [====================                   ] 51% Unzipping... platform-tools/sqlite
+build	Compilar APK	2026-12-07T23:23:02.6194573Z [====================                   ] 52% Unzipping... platform-tools/sqlite
+build	Compilar APK	2026-12-07T23:23:02.6273133Z [=====================                  ] 53% Unzipping... platform-tools/sqlite
+build	Compilar APK	2026-12-07T23:23:02.6356204Z [=====================                  ] 54% Unzipping... platform-tools/sqlite
+build	Compilar APK	2026-12-07T23:23:02.6534366Z [=====================                  ] 55% Unzipping... platform-tools/sqlite
+build	Compilar APK	2026-12-07T23:23:02.6538310Z [=======================================] 100% Unzipping... platform-tools/sqlit
+build	Compilar APK	2026-12-07T23:23:02.6539493Z 
+build	Compilar APK	2026-12-07T23:23:03.4237939Z Loading package information...                                                  
+build	Compilar APK	2026-12-07T23:23:03.4347543Z Loading local repository...                                                     
+build	Compilar APK	2026-12-07T23:23:03.4348896Z [                                       ] 3% Loading local repository...        
+build	Compilar APK	2026-12-07T23:23:03.4578865Z [                                       ] 3% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:03.7313661Z [=                                      ] 3% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:03.9857005Z [=                                      ] 4% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:04.0375511Z [=                                      ] 5% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:04.0885841Z [==                                     ] 5% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:04.1493085Z [==                                     ] 6% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:04.2294401Z [==                                     ] 7% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:04.2303582Z [===                                    ] 8% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:04.2603386Z [===                                    ] 8% Computing updates...               
+build	Compilar APK	2026-12-07T23:23:04.2743467Z [===                                    ] 10% Computing updates...              
+build	Compilar APK	2026-12-07T23:23:04.2793327Z [=======================================] 100% Computing updates...             
+build	Compilar APK	2026-12-07T23:23:04.2813114Z 
+build	Compilar APK	2026-12-07T23:23:05.0102296Z ^[[0m^[[1;34m# Ensure build layout^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0114010Z ^[[0m^[[1;30m# Create directory /home/runner/.buildozer^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0153530Z ^[[0m^[[1;30m# Create directory /home/runner/.buildozer/cache^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0169013Z ^[[0m^[[1;30m# Create directory /home/runner/work/binga-android/binga-android/.buildozer^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0189881Z ^[[0m^[[1;30m# Create directory /home/runner/work/binga-android/binga-android/bin^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0191183Z ^[[0m^[[1;30m# Create directory /home/runner/work/binga-android/binga-android/.buildozer/applibs^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0192499Z ^[[0m^[[1;30m# Create directory /home/runner/.buildozer/android/platform/android/platform^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0193988Z ^[[0m^[[1;30m# Create directory /home/runner/work/binga-android/binga-android/.buildozer/android/platform^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0195379Z ^[[0m^[[1;30m# Create directory /home/runner/work/binga-android/binga-android/.buildozer/android/app^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0195955Z ^[[0m^[[1;34m# Check configuration tokens^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0196289Z ^[[0m^[[1;34m# Preparing build^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0196621Z ^[[0m^[[1;34m# Check requirements for android^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0196962Z ^[[0m^[[1;30m# Search for Git (git)^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0197315Z ^[[0m^[[1;30m#  -> found at /usr/bin/git^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0197655Z ^[[0m^[[1;30m# Search for Cython (cython)^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0198138Z ^[[0m^[[1;30m#  -> found at /opt/hostedtoolcache/Python/3.11.18/x64/bin/cython^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0198620Z ^[[0m^[[1;30m# Search for Java compiler (javac)^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0199461Z ^[[0m^[[1;30m#  -> found at /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/javac^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0199991Z ^[[0m^[[1;30m# Search for Java keytool (keytool)^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0200547Z ^[[0m^[[1;30m#  -> found at /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/keytool^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0201044Z ^[[0m^[[1;34m# Install platform^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0201716Z ^[[0m^[[1;30m# Run 'git clone -b master --single-branch https://github.com/kivy/python-for-android.git python-for-android' ...^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0202560Z ^[[0m^[[1;30m# Cwd /home/runner/work/binga-android/binga-android/.buildozer/android/platform^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0207051Z ^[[0m^[[1;30m# Run '/opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m pip install -q --user appdirs colorama>=0.3.3 jinja2 sh>=2, <3.0; sys_platform!="win32" meson ninja build toml packaging setuptools wheel~=0.43.0' ...^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0208726Z ^[[0m^[[1;30m# Cwd None^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0209282Z ^[[0m^[[1;34m# Android ANT is missing, downloading^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0210331Z ^[[0m^[[1;30m# Downloading https://archive.apache.org/dist/ant/binaries/apache-ant-1.9.4-bin.tar.gz^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0211809Z ^[[0m^[[1;30m# Extracting apache-ant-1.9.4-bin.tar.gz to /home/runner/.buildozer/android/platform/apache-ant-1.9.4^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0213041Z ^[[0m^[[1;34m# Apache ANT installation done.^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0213704Z ^[[0m^[[1;34m# Android SDK is missing, downloading^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0214873Z ^[[0m^[[1;30m# Downloading https://dl.google.com/android/repository/commandlinetools-linux-6514223_latest.zip^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0216142Z ^[[0m^[[1;34m# Unpacking Android SDK^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0217409Z ^[[0m^[[1;30m# Extracting commandlinetools-linux-6514223_latest.zip to /home/runner/.buildozer/android/platform/android-sdk^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0219267Z ^[[0m^[[1;30m# Run 'unzip -q /home/runner/.buildozer/android/platform/android-sdk/commandlinetools-linux-6514223_latest.zip' ...^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0220676Z ^[[0m^[[1;30m# Cwd /home/runner/.buildozer/android/platform/android-sdk^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0221563Z ^[[0m^[[1;34m# Android SDK tools base installation done.^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0222710Z ^[[0m^[[1;34m# Recommended android's NDK version by p4a is: 28c^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0223686Z ^[[0m^[[1;34m# Android NDK is missing, downloading^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0224716Z ^[[0m^[[1;30m# Downloading https://dl.google.com/android/repository/android-ndk-r25b-linux.zip^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0225650Z ^[[0m^[[1;34m# Unpacking Android NDK^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0226618Z ^[[0m^[[1;30m# Extracting android-ndk-r25b-linux.zip to /home/runner/.buildozer/android/platform^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0228063Z ^[[0m^[[1;30m# Run 'unzip -q /home/runner/.buildozer/android/platform/android-ndk-r25b-linux.zip' ...^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0229147Z ^[[0m^[[1;30m# Cwd /home/runner/.buildozer/android/platform^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0230663Z ^[[0m^[[1;30m# Rename /home/runner/.buildozer/android/platform/android-ndk-r25b to /home/runner/.buildozer/android/platform/android-ndk-r25b^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0232048Z ^[[0m^[[1;34m# Android NDK installation done.^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0233095Z ^[[0m^[[1;34m# Installing/updating SDK platform tools if necessary^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0235245Z ^[[0m^[[1;30m# Run (expect) ['/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager', '--sdk_root=/home/runner/.buildozer/android/platform/android-sdk', 'platform-tools']^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0237044Z ^[[0m^[[1;30m# Cwd /home/runner/.buildozer/android/platform/android-sdk^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0238854Z ^[[0m^[[1;30m# Run (expect) ['/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager', '--sdk_root=/home/runner/.buildozer/android/platform/android-sdk', '--update']^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0240559Z ^[[0m^[[1;30m# Cwd /home/runner/.buildozer/android/platform/android-sdk^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0241366Z ^[[0m^[[1;34m# Updating SDK build tools if necessary^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0242732Z ^[[0m^[[1;30m# build-tools folder not found /home/runner/.buildozer/android/platform/android-sdk/build-tools^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0244891Z ^[[0m^[[1;30m# Run '/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --sdk_root=/home/runner/.buildozer/android/platform/android-sdk --list' ...^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0246520Z ^[[0m^[[1;30m# Cwd /home/runner/.buildozer/android/platform/android-sdk^[[0m
+build	Compilar APK	2026-12-07T23:23:05.0247403Z Loading package information...                                                  
+build	Compilar APK	2026-12-07T23:23:05.0498681Z Loading local repository...                                                     
+build	Compilar APK	2026-12-07T23:23:05.0523541Z [=========                              ] 25% Loading local repository...       
+build	Compilar APK	2026-12-07T23:23:05.0610075Z [=========                              ] 25% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.4106782Z [==========                             ] 27% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.4210328Z [============                           ] 32% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5138120Z [=============                          ] 33% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5143482Z [=============                          ] 35% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5432429Z [==============                         ] 36% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5444048Z [==============                         ] 38% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5695757Z [===============                        ] 39% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5703502Z [================                       ] 41% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5930210Z [================                       ] 42% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.5943951Z [=================                      ] 44% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.6204839Z [==================                     ] 45% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.6223426Z [==================                     ] 47% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.6454042Z [===================                    ] 48% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.6471140Z [===================                    ] 50% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.6735276Z [====================                   ] 51% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.6747053Z [=====================                  ] 53% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.7256099Z [=====================                  ] 54% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.7257006Z [======================                 ] 56% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.7623554Z [======================                 ] 57% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.7643510Z [=======================                ] 59% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.7983847Z [========================               ] 60% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8003489Z [========================               ] 62% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8323783Z [=========================              ] 63% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8343329Z [=========================              ] 65% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8533942Z [==========================             ] 66% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8553350Z [===========================            ] 68% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8733752Z [===========================            ] 69% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8734998Z [============================           ] 71% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8933759Z [============================           ] 72% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.8934877Z [=============================          ] 74% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.9053925Z [=============================          ] 75% Fetch remote repository...        
+build	Compilar APK	2026-12-07T23:23:05.9054700Z [=============================          ] 75% Computing updates...              
+build	Compilar APK	2026-12-07T23:23:05.9055389Z [=======================================] 100% Computing updates...             
+build	Compilar APK	2026-12-07T23:23:05.9055963Z Installed packages:
+build	Compilar APK	2026-12-07T23:23:05.9799449Z   Path           | Version | Description                | Location       
+build	Compilar APK	2026-12-07T23:23:05.9895908Z   -------        | ------- | -------                    | -------        
+build	Compilar APK	2026-12-07T23:23:05.9896908Z   platform-tools | 37.0.3  | Android SDK Platform-Tools | platform-tools/
+build	Compilar APK	2026-12-07T23:23:05.9897801Z   tools          | 2.0.0   | Android SDK Tools 2        | tools/         
+build	Compilar APK	2026-12-07T23:23:05.9898400Z 
+build	Compilar APK	2026-12-07T23:23:05.9913302Z Available Packages:
+build	Compilar APK	2026-12-07T23:23:05.9983676Z   Path                                                                            | Version           | Description                                                       
+build	Compilar APK	2026-12-07T23:23:06.0203530Z   -------                                                                         | -------           | -------                                                           
+build	Compilar APK	2026-12-07T23:23:06.0207861Z   add-ons;addon-google_apis-google-15                                             | 3                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0219780Z   add-ons;addon-google_apis-google-16                                             | 4                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0221332Z   add-ons;addon-google_apis-google-17                                             | 4                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0222974Z   add-ons;addon-google_apis-google-18                                             | 4                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0225001Z   add-ons;addon-google_apis-google-19                                             | 20                | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0229790Z   add-ons;addon-google_apis-google-21                                             | 1                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0231381Z   add-ons;addon-google_apis-google-22                                             | 1                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0233026Z   add-ons;addon-google_apis-google-23                                             | 1                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0234787Z   add-ons;addon-google_apis-google-24                                             | 1                 | Google APIs                                                       
+build	Compilar APK	2026-12-07T23:23:06.0236219Z   build-tools;19.1.0                                                              | 19.1.0            | Android SDK Build-Tools 19.1                                      
+build	Compilar APK	2026-12-07T23:23:06.0237589Z   build-tools;20.0.0                                                              | 20.0.0            | Android SDK Build-Tools 20                                        
+build	Compilar APK	2026-12-07T23:23:06.0238960Z   build-tools;21.1.2                                                              | 21.1.2            | Android SDK Build-Tools 21.1.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0240341Z   build-tools;22.0.1                                                              | 22.0.1            | Android SDK Build-Tools 22.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0241747Z   build-tools;23.0.1                                                              | 23.0.1            | Android SDK Build-Tools 23.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0250805Z   build-tools;23.0.2                                                              | 23.0.2            | Android SDK Build-Tools 23.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0252263Z   build-tools;23.0.3                                                              | 23.0.3            | Android SDK Build-Tools 23.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0253910Z   build-tools;24.0.0                                                              | 24.0.0            | Android SDK Build-Tools 24                                        
+build	Compilar APK	2026-12-07T23:23:06.0255313Z   build-tools;24.0.1                                                              | 24.0.1            | Android SDK Build-Tools 24.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0256748Z   build-tools;24.0.2                                                              | 24.0.2            | Android SDK Build-Tools 24.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0262151Z   build-tools;24.0.3                                                              | 24.0.3            | Android SDK Build-Tools 24.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0263713Z   build-tools;25.0.0                                                              | 25.0.0            | Android SDK Build-Tools 25                                        
+build	Compilar APK	2026-12-07T23:23:06.0265134Z   build-tools;25.0.1                                                              | 25.0.1            | Android SDK Build-Tools 25.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0266525Z   build-tools;25.0.2                                                              | 25.0.2            | Android SDK Build-Tools 25.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0267941Z   build-tools;25.0.3                                                              | 25.0.3            | Android SDK Build-Tools 25.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0269345Z   build-tools;26.0.0                                                              | 26.0.0            | Android SDK Build-Tools 26                                        
+build	Compilar APK	2026-12-07T23:23:06.0270724Z   build-tools;26.0.1                                                              | 26.0.1            | Android SDK Build-Tools 26.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0272391Z   build-tools;26.0.2                                                              | 26.0.2            | Android SDK Build-Tools 26.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0273966Z   build-tools;26.0.3                                                              | 26.0.3            | Android SDK Build-Tools 26.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0275360Z   build-tools;27.0.0                                                              | 27.0.0            | Android SDK Build-Tools 27                                        
+build	Compilar APK	2026-12-07T23:23:06.0276746Z   build-tools;27.0.1                                                              | 27.0.1            | Android SDK Build-Tools 27.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0278201Z   build-tools;27.0.2                                                              | 27.0.2            | Android SDK Build-Tools 27.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0279659Z   build-tools;27.0.3                                                              | 27.0.3            | Android SDK Build-Tools 27.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0281069Z   build-tools;28.0.0                                                              | 28.0.0            | Android SDK Build-Tools 28                                        
+build	Compilar APK	2026-12-07T23:23:06.0282457Z   build-tools;28.0.1                                                              | 28.0.1            | Android SDK Build-Tools 28.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0290248Z   build-tools;28.0.2                                                              | 28.0.2            | Android SDK Build-Tools 28.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0292719Z   build-tools;28.0.3                                                              | 28.0.3            | Android SDK Build-Tools 28.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0294282Z   build-tools;29.0.0                                                              | 29.0.0            | Android SDK Build-Tools 29                                        
+build	Compilar APK	2026-12-07T23:23:06.0296348Z   build-tools;29.0.1                                                              | 29.0.1            | Android SDK Build-Tools 29.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0299650Z   build-tools;29.0.2                                                              | 29.0.2            | Android SDK Build-Tools 29.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0301370Z   build-tools;29.0.3                                                              | 29.0.3            | Android SDK Build-Tools 29.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0303603Z   build-tools;30.0.0                                                              | 30.0.0            | Android SDK Build-Tools 30                                        
+build	Compilar APK	2026-12-07T23:23:06.0323670Z   build-tools;30.0.1                                                              | 30.0.1            | Android SDK Build-Tools 30.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0325182Z   build-tools;30.0.2                                                              | 30.0.2            | Android SDK Build-Tools 30.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0326652Z   build-tools;30.0.3                                                              | 30.0.3            | Android SDK Build-Tools 30.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0328111Z   build-tools;31.0.0                                                              | 31.0.0            | Android SDK Build-Tools 31                                        
+build	Compilar APK	2026-12-07T23:23:06.0330486Z   build-tools;32.0.0                                                              | 32.0.0            | Android SDK Build-Tools 32                                        
+build	Compilar APK	2026-12-07T23:23:06.0338580Z   build-tools;32.1.0-rc1                                                          | 32.1.0 rc1        | Android SDK Build-Tools 32.1-rc1                                  
+build	Compilar APK	2026-12-07T23:23:06.0340850Z   build-tools;33.0.0                                                              | 33.0.0            | Android SDK Build-Tools 33                                        
+build	Compilar APK	2026-12-07T23:23:06.0342649Z   build-tools;33.0.1                                                              | 33.0.1            | Android SDK Build-Tools 33.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.0554386Z   build-tools;33.0.2                                                              | 33.0.2            | Android SDK Build-Tools 33.0.2                                    
+build	Compilar APK	2026-12-07T23:23:06.0574003Z   build-tools;33.0.3                                                              | 33.0.3            | Android SDK Build-Tools 33.0.3                                    
+build	Compilar APK	2026-12-07T23:23:06.0755693Z   build-tools;34.0.0                                                              | 34.0.0            | Android SDK Build-Tools 34                                        
+build	Compilar APK	2026-12-07T23:23:06.0773771Z   build-tools;34.0.0-rc1                                                          | 34.0.0 rc1        | Android SDK Build-Tools 34-rc1                                    
+build	Compilar APK	2026-12-07T23:23:06.0924430Z   build-tools;34.0.0-rc2                                                          | 34.0.0 rc2        | Android SDK Build-Tools 34-rc2                                    
+build	Compilar APK	2026-12-07T23:23:06.0944028Z   build-tools;34.0.0-rc3                                                          | 34.0.0 rc3        | Android SDK Build-Tools 34-rc3                                    
+build	Compilar APK	2026-12-07T23:23:06.1003154Z   build-tools;35.0.0                                                              | 35.0.0            | Android SDK Build-Tools 35                                        
+build	Compilar APK	2026-12-07T23:23:06.1018422Z   build-tools;35.0.0-rc1                                                          | 35.0.0 rc1        | Android SDK Build-Tools 35-rc1                                    
+build	Compilar APK	2026-12-07T23:23:06.1043730Z   build-tools;35.0.0-rc2                                                          | 35.0.0 rc2        | Android SDK Build-Tools 35-rc2                                    
+build	Compilar APK	2026-12-07T23:23:06.1144514Z   build-tools;35.0.0-rc3                                                          | 35.0.0 rc3        | Android SDK Build-Tools 35-rc3                                    
+build	Compilar APK	2026-12-07T23:23:06.1146310Z   build-tools;35.0.0-rc4                                                          | 35.0.0 rc4        | Android SDK Build-Tools 35-rc4                                    
+build	Compilar APK	2026-12-07T23:23:06.1294458Z   build-tools;35.0.1                                                              | 35.0.1            | Android SDK Build-Tools 35.0.1                                    
+build	Compilar APK	2026-12-07T23:23:06.1312105Z   build-tools;36.0.0                                                              | 36.0.0            | Android SDK Build-Tools 36                                        
+build	Compilar APK	2026-12-07T23:23:06.1414363Z   build-tools;36.0.0-rc1                                                          | 36.0.0 rc1        | Android SDK Build-Tools 36-rc1                                    
+build	Compilar APK	2026-12-07T23:23:06.1420718Z   build-tools;36.0.0-rc3                                                          | 36.0.0 rc3        | Android SDK Build-Tools 36-rc3                                    
+build	Compilar APK	2026-12-07T23:23:06.1676310Z   build-tools;36.0.0-rc4                                                          | 36.0.0 rc4        | Android SDK Build-Tools 36-rc4                                    
+build	Compilar APK	2026-12-07T23:23:06.1677936Z   build-tools;36.0.0-rc5                                                          | 36.0.0 rc5        | Android SDK Build-Tools 36-rc5                                    
+build	Compilar APK	2026-12-07T23:23:06.1922343Z   build-tools;36.1.0                                                              | 36.1.0            | Android SDK Build-Tools 36.1                                      
+build	Compilar APK	2026-12-07T23:23:06.2137780Z   build-tools;36.1.0-rc1                                                          | 36.1.0 rc1        | Android SDK Build-Tools 36.1-rc1                                  
+build	Compilar APK	2026-12-07T23:23:06.2324378Z   build-tools;37.0.0                                                              | 37.0.0            | Android SDK Build-Tools 37                                        
+build	Compilar APK	2026-12-07T23:23:06.2474378Z   build-tools;37.0.0-rc1                                                          | 37.0.0 rc1        | Android SDK Build-Tools 37-rc1                                    
+build	Compilar APK	2026-12-07T23:23:06.2484526Z   build-tools;37.0.0-rc2                                                          | 37.0.0 rc2        | Android SDK Build-Tools 37-rc2                                    
+build	Compilar APK	2026-12-07T23:23:06.2486354Z   build-tools;38.0.0-rc1                                                          | 38.0.0 rc1        | Android SDK Build-Tools 38-rc1                                    
+build	Compilar APK	2026-12-07T23:23:06.2488465Z   build;lightbuild;0.0.10-alpha01                                                 | 0.0.10 rc1        | Lightbuild                                                        
+build	Compilar APK	2026-12-07T23:23:06.2490293Z   build;lightbuild;0.0.20-alpha01                                                 | 0.0.20 rc1        | Lightbuild                                                        
+build	Compilar APK	2026-12-07T23:23:06.2506786Z   build;lightbuild;0.0.20-alpha02                                                 | 0.0.20 rc2        | Lightbuild                                                        
+build	Compilar APK	2026-12-07T23:23:06.2508842Z   build;lightbuild;0.0.30                                                         | 0.0.30            | Lightbuild                                                        
+build	Compilar APK	2026-12-07T23:23:06.2510329Z   build;templates                                                                 | 0.1.3             | Android Project Templates                                         
+build	Compilar APK	2026-12-07T23:23:06.2511512Z   cmake;3.10.2.4988404                                                            | 3.10.2            | CMake 3.10.2.4988404                                              
+build	Compilar APK	2026-12-07T23:23:06.2512573Z   cmake;3.18.1                                                                    | 3.18.1            | CMake 3.18.1                                                      
+build	Compilar APK	2026-12-07T23:23:06.2513981Z   cmake;3.22.1                                                                    | 3.22.1            | CMake 3.22.1                                                      
+build	Compilar APK	2026-12-07T23:23:06.2515063Z   cmake;3.30.3                                                                    | 3.30.3            | CMake 3.30.3                                                      
+build	Compilar APK	2026-12-07T23:23:06.2516290Z   cmake;3.30.4                                                                    | 3.30.4            | CMake 3.30.4                                                      
+build	Compilar APK	2026-12-07T23:23:06.2517455Z   cmake;3.30.5                                                                    | 3.30.5            | CMake 3.30.5                                                      
+build	Compilar APK	2026-12-07T23:23:06.2518820Z   cmake;3.31.0                                                                    | 3.31.0            | CMake 3.31.0                                                      
+build	Compilar APK	2026-12-07T23:23:06.2519938Z   cmake;3.31.1                                                                    | 3.31.1            | CMake 3.31.1                                                      
+build	Compilar APK	2026-12-07T23:23:06.2521710Z   cmake;3.31.4                                                                    | 3.31.4            | CMake 3.31.4                                                      
+build	Compilar APK	2026-12-07T23:23:06.2534173Z   cmake;3.31.5                                                                    | 3.31.5            | CMake 3.31.5                                                      
+build	Compilar APK	2026-12-07T23:23:06.2535909Z   cmake;3.31.6                                                                    | 3.31.6            | CMake 3.31.6                                                      
+build	Compilar APK	2026-12-07T23:23:06.2538073Z   cmake;3.6.4111459                                                               | 3.6.4111459       | CMake 3.6.4111459                                                 
+build	Compilar APK	2026-12-07T23:23:06.2539533Z   cmake;4.0.2                                                                     | 4.0.2             | CMake 4.0.2                                                       
+build	Compilar APK	2026-12-07T23:23:06.2541902Z   cmake;4.0.3                                                                     | 4.0.3             | CMake 4.0.3                                                       
+build	Compilar APK	2026-12-07T23:23:06.2543479Z   cmake;4.1.0                                                                     | 4.1.0             | CMake 4.1.0                                                       
+build	Compilar APK	2026-12-07T23:23:06.2546014Z   cmake;4.1.1                                                                     | 4.1.1             | CMake 4.1.1                                                       
+build	Compilar APK	2026-12-07T23:23:06.2547391Z   cmake;4.1.2                                                                     | 4.1.2             | CMake 4.1.2                                                       
+build	Compilar APK	2026-12-07T23:23:06.2549292Z   cmdline-tools;1.0                                                               | 1.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2550902Z   cmdline-tools;10.0                                                              | 10.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2555196Z   cmdline-tools;11.0                                                              | 11.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2556591Z   cmdline-tools;12.0                                                              | 12.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2557903Z   cmdline-tools;13.0                                                              | 13.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2559228Z   cmdline-tools;16.0                                                              | 16.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2560614Z   cmdline-tools;16.0-alpha01                                                      | 16.0.0 rc1        | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2561987Z   cmdline-tools;17.0                                                              | 17.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2563493Z   cmdline-tools;19.0                                                              | 19.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2564848Z   cmdline-tools;19.0-alpha01                                                      | 19.0.0 rc1        | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2566218Z   cmdline-tools;2.1                                                               | 2.1               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2567534Z   cmdline-tools;20.0                                                              | 20.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2568799Z   cmdline-tools;21.0                                                              | 21.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2570093Z   cmdline-tools;22.0                                                              | 22.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2571659Z   cmdline-tools;23.0                                                              | 23.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2593310Z   cmdline-tools;24.0                                                              | 24.0              | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2594634Z   cmdline-tools;3.0                                                               | 3.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2595970Z   cmdline-tools;4.0                                                               | 4.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2597298Z   cmdline-tools;5.0                                                               | 5.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2598637Z   cmdline-tools;6.0                                                               | 6.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2599967Z   cmdline-tools;7.0                                                               | 7.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2601280Z   cmdline-tools;8.0                                                               | 8.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2602594Z   cmdline-tools;9.0                                                               | 9.0               | Android SDK Command-line Tools                                    
+build	Compilar APK	2026-12-07T23:23:06.2604302Z   cmdline-tools;latest                                                            | 24.0              | Android SDK Command-line Tools (latest)                           
+build	Compilar APK	2026-12-07T23:23:06.2605667Z   emulator                                                                        | 37.3.10           | Android Emulator                                                  
+build	Compilar APK	2026-12-07T23:23:06.2607058Z   extras;android;m2repository                                                     | 47.0.0            | Android Support Repository                                        
+build	Compilar APK	2026-12-07T23:23:06.2608507Z   extras;google;auto                                                              | 2.0               | Android Auto Desktop Head Unit Emulator                           
+build	Compilar APK	2026-12-07T23:23:06.2609949Z   extras;google;google_play_services                                              | 49                | Google Play services                                              
+build	Compilar APK	2026-12-07T23:23:06.2611499Z   extras;google;instantapps                                                       | 1.9.0             | Google Play Instant Development SDK (Deprecated)                  
+build	Compilar APK	2026-12-07T23:23:06.2633199Z   extras;google;m2repository                                                      | 58                | Google Repository                                                 
+build	Compilar APK	2026-12-07T23:23:06.2634638Z   extras;google;market_apk_expansion                                              | 1                 | Google Play APK Expansion library                                 
+build	Compilar APK	2026-12-07T23:23:06.2636019Z   extras;google;market_licensing                                                  | 1                 | Google Play Licensing Library                                     
+build	Compilar APK	2026-12-07T23:23:06.2637220Z   extras;google;simulators                                                        | 1                 | Android Auto API Simulators                                       
+build	Compilar APK	2026-12-07T23:23:06.2638018Z   extras;google;webdriver                                                         | 2                 | Google Web Driver                                                 
+build	Compilar APK	2026-12-07T23:23:06.2639284Z   ndk-bundle                                                                      | 22.1.7171670      | NDK                                                               
+build	Compilar APK	2026-12-07T23:23:06.2640567Z   ndk;16.1.4479499                                                                | 16.1.4479499      | NDK (Side by side) 16.1.4479499                                   
+build	Compilar APK	2026-12-07T23:23:06.2641478Z   ndk;17.2.4988734                                                                | 17.2.4988734      | NDK (Side by side) 17.2.4988734                                   
+build	Compilar APK	2026-12-07T23:23:06.2642206Z   ndk;18.1.5063045                                                                | 18.1.5063045      | NDK (Side by side) 18.1.5063045                                   
+build	Compilar APK	2026-12-07T23:23:06.2643291Z   ndk;19.2.5345600                                                                | 19.2.5345600      | NDK (Side by side) 19.2.5345600                                   
+build	Compilar APK	2026-12-07T23:23:06.2644718Z   ndk;20.0.5594570                                                                | 20.0.5594570      | NDK (Side by side) 20.0.5594570                                   
+build	Compilar APK	2026-12-07T23:23:06.2646093Z   ndk;20.1.5948944                                                                | 20.1.5948944      | NDK (Side by side) 20.1.5948944                                   
+build	Compilar APK	2026-12-07T23:23:06.2647445Z   ndk;21.0.6113669                                                                | 21.0.6113669      | NDK (Side by side) 21.0.6113669                                   
+build	Compilar APK	2026-12-07T23:23:06.2648803Z   ndk;21.1.6352462                                                                | 21.1.6352462      | NDK (Side by side) 21.1.6352462                                   
+build	Compilar APK	2026-12-07T23:23:06.2650409Z   ndk;21.2.6472646                                                                | 21.2.6472646      | NDK (Side by side) 21.2.6472646                                   
+build	Compilar APK	2026-12-07T23:23:06.2651454Z   ndk;21.3.6528147                                                                | 21.3.6528147      | NDK (Side by side) 21.3.6528147                                   
+build	Compilar APK	2026-12-07T23:23:06.2652175Z   ndk;21.4.7075529                                                                | 21.4.7075529      | NDK (Side by side) 21.4.7075529                                   
+build	Compilar APK	2026-12-07T23:23:06.2653084Z   ndk;22.0.7026061                                                                | 22.0.7026061      | NDK (Side by side) 22.0.7026061                                   
+build	Compilar APK	2026-12-07T23:23:06.2653825Z   ndk;22.1.7171670                                                                | 22.1.7171670      | NDK (Side by side) 22.1.7171670                                   
+build	Compilar APK	2026-12-07T23:23:06.2654551Z   ndk;23.0.7599858                                                                | 23.0.7599858      | NDK (Side by side) 23.0.7599858                                   
+build	Compilar APK	2026-12-07T23:23:06.2655261Z   ndk;23.1.7779620                                                                | 23.1.7779620      | NDK (Side by side) 23.1.7779620                                   
+build	Compilar APK	2026-12-07T23:23:06.2655983Z   ndk;23.2.8568313                                                                | 23.2.8568313      | NDK (Side by side) 23.2.8568313                                   
+build	Compilar APK	2026-12-07T23:23:06.2656691Z   ndk;24.0.8215888                                                                | 24.0.8215888      | NDK (Side by side) 24.0.8215888                                   
+build	Compilar APK	2026-12-07T23:23:06.2657401Z   ndk;25.0.8775105                                                                | 25.0.8775105      | NDK (Side by side) 25.0.8775105                                   
+build	Compilar APK	2026-12-07T23:23:06.2658108Z   ndk;25.1.8937393                                                                | 25.1.8937393      | NDK (Side by side) 25.1.8937393                                   
+build	Compilar APK	2026-12-07T23:23:06.2658812Z   ndk;25.2.9519653                                                                | 25.2.9519653      | NDK (Side by side) 25.2.9519653                                   
+build	Compilar APK	2026-12-07T23:23:06.2659754Z   ndk;26.0.10792818                                                               | 26.0.10792818     | NDK (Side by side) 26.0.10792818                                  
+build	Compilar APK	2026-12-07T23:23:06.2660473Z   ndk;26.1.10909125                                                               | 26.1.10909125     | NDK (Side by side) 26.1.10909125                                  
+build	Compilar APK	2026-12-07T23:23:06.2661198Z   ndk;26.2.11394342                                                               | 26.2.11394342     | NDK (Side by side) 26.2.11394342                                  
+build	Compilar APK	2026-12-07T23:23:06.2661915Z   ndk;26.3.11579264                                                               | 26.3.11579264     | NDK (Side by side) 26.3.11579264                                  
+build	Compilar APK	2026-12-07T23:23:06.2662651Z   ndk;27.0.11718014                                                               | 27.0.11718014 rc1 | NDK (Side by side) 27.0.11718014                                  
+build	Compilar APK	2026-12-07T23:23:06.2664081Z   ndk;27.0.11902837                                                               | 27.0.11902837 rc2 | NDK (Side by side) 27.0.11902837                                  
+build	Compilar APK	2026-12-07T23:23:06.2665403Z   ndk;27.0.12077973                                                               | 27.0.12077973     | NDK (Side by side) 27.0.12077973                                  
+build	Compilar APK	2026-12-07T23:23:06.2666458Z   ndk;27.1.12297006                                                               | 27.1.12297006     | NDK (Side by side) 27.1.12297006                                  
+build	Compilar APK	2026-12-07T23:23:06.2667196Z   ndk;27.2.12479018                                                               | 27.2.12479018     | NDK (Side by side) 27.2.12479018                                  
+build	Compilar APK	2026-12-07T23:23:06.2668145Z   ndk;27.3.13750724                                                               | 27.3.13750724     | NDK (Side by side) 27.3.13750724                                  
+build	Compilar APK	2026-12-07T23:23:06.2668890Z   ndk;28.0.12433566                                                               | 28.0.12433566 rc1 | NDK (Side by side) 28.0.12433566                                  
+build	Compilar APK	2026-12-07T23:23:06.2669635Z   ndk;28.0.12674087                                                               | 28.0.12674087 rc2 | NDK (Side by side) 28.0.12674087                                  
+build	Compilar APK	2026-12-07T23:23:06.2670388Z   ndk;28.0.12916984                                                               | 28.0.12916984 rc3 | NDK (Side by side) 28.0.12916984                                  
+build	Compilar APK	2026-12-07T23:23:06.2671115Z   ndk;28.0.13004108                                                               | 28.0.13004108     | NDK (Side by side) 28.0.13004108                                  
+build	Compilar APK	2026-12-07T23:23:06.2671837Z   ndk;28.1.13356709                                                               | 28.1.13356709     | NDK (Side by side) 28.1.13356709                                  
+build	Compilar APK	2026-12-07T23:23:06.2672555Z   ndk;28.2.13676358                                                               | 28.2.13676358     | NDK (Side by side) 28.2.13676358                                  
+build	Compilar APK	2026-12-07T23:23:06.2673793Z   ndk;29.0.13113456                                                               | 29.0.13113456 rc1 | NDK (Side by side) 29.0.13113456                                  
+build	Compilar APK	2026-12-07T23:23:06.2674537Z   ndk;29.0.13599879                                                               | 29.0.13599879 rc2 | NDK (Side by side) 29.0.13599879                                  
+build	Compilar APK	2026-12-07T23:23:06.2675262Z   ndk;29.0.13846066                                                               | 29.0.13846066 rc3 | NDK (Side by side) 29.0.13846066                                  
+build	Compilar APK	2026-12-07T23:23:06.2675995Z   ndk;29.0.14033849                                                               | 29.0.14033849 rc4 | NDK (Side by side) 29.0.14033849                                  
+build	Compilar APK	2026-12-07T23:23:06.2676872Z   ndk;29.0.14206865                                                               | 29.0.14206865     | NDK (Side by side) 29.0.14206865                                  
+build	Compilar APK	2026-12-07T23:23:06.2677586Z   ndk;30.0.14904198                                                               | 30.0.14904198 rc1 | NDK (Side by side) 30.0.14904198                                  
+build	Compilar APK	2026-12-07T23:23:06.2678313Z   ndk;30.0.15729638                                                               | 30.0.15729638 rc2 | NDK (Side by side) 30.0.15729638                                  
+build	Compilar APK	2026-12-07T23:23:06.2679034Z   ndk;30.0.16138531                                                               | 30.0.16138531 rc3 | NDK (Side by side) 30.0.16138531                                  
+build	Compilar APK	2026-12-07T23:23:06.2679754Z   ndk;30.0.16248370                                                               | 30.0.16248370     | NDK (Side by side) 30.0.16248370                                  
+build	Compilar APK	2026-12-07T23:23:06.2680494Z   platform-tools                                                                  | 37.0.3            | Android SDK Platform-Tools                                        
+build	Compilar APK	2026-12-07T23:23:06.2681247Z   platforms;android-10                                                            | 2                 | Android SDK Platform 10                                           
+build	Compilar APK	2026-12-07T23:23:06.2681994Z   platforms;android-11                                                            | 2                 | Android SDK Platform 11                                           
+build	Compilar APK	2026-12-07T23:23:06.2682728Z   platforms;android-12                                                            | 3                 | Android SDK Platform 12                                           
+build	Compilar APK	2026-12-07T23:23:06.2683866Z   platforms;android-13                                                            | 1                 | Android SDK Platform 13                                           
+build	Compilar APK	2026-12-07T23:23:06.2684618Z   platforms;android-14                                                            | 4                 | Android SDK Platform 14                                           
+build	Compilar APK	2026-12-07T23:23:06.2685355Z   platforms;android-15                                                            | 5                 | Android SDK Platform 15                                           
+build	Compilar APK	2026-12-07T23:23:06.2686096Z   platforms;android-16                                                            | 5                 | Android SDK Platform 16                                           
+build	Compilar APK	2026-12-07T23:23:06.2686822Z   platforms;android-17                                                            | 3                 | Android SDK Platform 17                                           
+build	Compilar APK	2026-12-07T23:23:06.2687551Z   platforms;android-18                                                            | 3                 | Android SDK Platform 18                                           
+build	Compilar APK	2026-12-07T23:23:06.2688297Z   platforms;android-19                                                            | 4                 | Android SDK Platform 19                                           
+build	Compilar APK	2026-12-07T23:23:06.2689047Z   platforms;android-20                                                            | 2                 | Android SDK Platform 20                                           
+build	Compilar APK	2026-12-07T23:23:06.2689781Z   platforms;android-21                                                            | 2                 | Android SDK Platform 21                                           
+build	Compilar APK	2026-12-07T23:23:06.2690510Z   platforms;android-22                                                            | 2                 | Android SDK Platform 22                                           
+build	Compilar APK	2026-12-07T23:23:06.2691247Z   platforms;android-23                                                            | 3                 | Android SDK Platform 23                                           
+build	Compilar APK	2026-12-07T23:23:06.2692110Z   platforms;android-24                                                            | 2                 | Android SDK Platform 24                                           
+build	Compilar APK	2026-12-07T23:23:06.2693077Z   platforms;android-25                                                            | 3                 | Android SDK Platform 25                                           
+build	Compilar APK	2026-12-07T23:23:06.2693823Z   platforms;android-26                                                            | 2                 | Android SDK Platform 26                                           
+build	Compilar APK	2026-12-07T23:23:06.2694554Z   platforms;android-27                                                            | 3                 | Android SDK Platform 27                                           
+build	Compilar APK	2026-12-07T23:23:06.2695292Z   platforms;android-28                                                            | 6                 | Android SDK Platform 28                                           
+build	Compilar APK	2026-12-07T23:23:06.2696025Z   platforms;android-29                                                            | 5                 | Android SDK Platform 29                                           
+build	Compilar APK	2026-12-07T23:23:06.2696766Z   platforms;android-30                                                            | 3                 | Android SDK Platform 30                                           
+build	Compilar APK	2026-12-07T23:23:06.2697490Z   platforms;android-31                                                            | 1                 | Android SDK Platform 31                                           
+build	Compilar APK	2026-12-07T23:23:06.2698220Z   platforms;android-32                                                            | 1                 | Android SDK Platform 32                                           
+build	Compilar APK	2026-12-07T23:23:06.2698944Z   platforms;android-33                                                            | 3                 | Android SDK Platform 33                                           
+build	Compilar APK	2026-12-07T23:23:06.2699826Z   platforms;android-34                                                            | 3                 | Android SDK Platform 34                                           
+build	Compilar APK	2026-12-07T23:23:06.2700574Z   platforms;android-35                                                            | 2                 | Android SDK Platform 35                                           
+build	Compilar APK	2026-12-07T23:23:06.2701302Z   platforms;android-36                                                            | 2                 | Android SDK Platform 36                                           
+build	Compilar APK	2026-12-07T23:23:06.2702029Z   platforms;android-7                                                             | 3                 | Android SDK Platform 7                                            
+build	Compilar APK	2026-12-07T23:23:06.2702746Z   platforms;android-8                                                             | 3                 | Android SDK Platform 8                                            
+build	Compilar APK	2026-12-07T23:23:06.2703581Z   platforms;android-9                                                             | 2                 | Android SDK Platform 9                                            
+build	Compilar APK	2026-12-07T23:23:06.2704332Z   skiaparser;1                                                                    | 6                 | Layout Inspector image server for API 29-30                       
+build	Compilar APK	2026-12-07T23:23:06.2705075Z   skiaparser;2                                                                    | 3                 | Layout Inspector image server for API S                           
+build	Compilar APK	2026-12-07T23:23:06.2705807Z   skiaparser;3                                                                    | 8                 | Layout Inspector image server for API 31-36                       
+build	Compilar APK	2026-12-07T23:23:06.2706533Z   sources;android-15                                                              | 2                 | Sources for Android 15                                            
+build	Compilar APK	2026-12-07T23:23:06.2707257Z   sources;android-16                                                              | 2                 | Sources for Android 16                                            
+build	Compilar APK	2026-12-07T23:23:06.2708133Z   sources;android-17                                                              | 1                 | Sources for Android 17                                            
+build	Compilar APK	2026-12-07T23:23:06.2708852Z   sources;android-18                                                              | 1                 | Sources for Android 18                                            
+build	Compilar APK	2026-12-07T23:23:06.2709571Z   sources;android-19                                                              | 2                 | Sources for Android 19                                            
+build	Compilar APK	2026-12-07T23:23:06.2710279Z   sources;android-20                                                              | 1                 | Sources for Android 20                                            
+build	Compilar APK	2026-12-07T23:23:06.2710992Z   sources;android-21                                                              | 1                 | Sources for Android 21                                            
+build	Compilar APK	2026-12-07T23:23:06.2711718Z   sources;android-22                                                              | 1                 | Sources for Android 22                                            
+build	Compilar APK	2026-12-07T23:23:06.2712434Z   sources;android-23                                                              | 1                 | Sources for Android 23                                            
+build	Compilar APK	2026-12-07T23:23:06.2713247Z   sources;android-24                                                              | 1                 | Sources for Android 24                                            
+build	Compilar APK	2026-12-07T23:23:06.2713958Z   sources;android-25                                                              | 1                 | Sources for Android 25                                            
+build	Compilar APK	2026-12-07T23:23:06.2714821Z   sources;android-26                                                              | 1                 | Sources for Android 26                                            
+build	Compilar APK	2026-12-07T23:23:06.2715539Z   sources;android-27                                                              | 1                 | Sources for Android 27                                            
+build	Compilar APK	2026-12-07T23:23:06.2716249Z   sources;android-28                                                              | 1                 | Sources for Android 28                                            
+build	Compilar APK	2026-12-07T23:23:06.2716957Z   sources;android-29                                                              | 1                 | Sources for Android 29                                            
+build	Compilar APK	2026-12-07T23:23:06.2717665Z   sources;android-30                                                              | 1                 | Sources for Android 30                                            
+build	Compilar APK	2026-12-07T23:23:06.2718377Z   sources;android-31                                                              | 1                 | Sources for Android 31                                            
+build	Compilar APK	2026-12-07T23:23:06.2719103Z   sources;android-32                                                              | 1                 | Sources for Android 32                                            
+build	Compilar APK	2026-12-07T23:23:06.2719815Z   sources;android-33                                                              | 1                 | Sources for Android 33                                            
+build	Compilar APK	2026-12-07T23:23:06.2720527Z   sources;android-34                                                              | 2                 | Sources for Android 34                                            
+build	Compilar APK	2026-12-07T23:23:06.2721247Z   sources;android-35                                                              | 1                 | Sources for Android 35                                            
+build	Compilar APK	2026-12-07T23:23:06.2721967Z   sources;android-36                                                              | 1                 | Sources for Android 36                                            
+build	Compilar APK	2026-12-07T23:23:06.2723193Z   system-images;android-10;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2724082Z   system-images;android-10;default;x86                                            | 5                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2724966Z   system-images;android-10;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2725866Z   system-images;android-10;google_apis;x86                                        | 6                 | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2726730Z   system-images;android-14;default;armeabi-v7a                                    | 2                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2727584Z   system-images;android-15;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2728420Z   system-images;android-15;default;x86                                            | 7                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2729263Z   system-images;android-15;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2730129Z   system-images;android-15;google_apis;x86                                        | 7                 | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2731135Z   system-images;android-16;default;armeabi-v7a                                    | 6                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2732006Z   system-images;android-16;default;mips                                           | 1                 | MIPS System Image                                                 
+build	Compilar APK	2026-12-07T23:23:06.2733020Z   system-images;android-16;default;x86                                            | 7                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2733907Z   system-images;android-16;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2734772Z   system-images;android-16;google_apis;x86                                        | 7                 | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2735623Z   system-images;android-17;default;armeabi-v7a                                    | 6                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2736461Z   system-images;android-17;default;mips                                           | 1                 | MIPS System Image                                                 
+build	Compilar APK	2026-12-07T23:23:06.2737264Z   system-images;android-17;default;x86                                            | 7                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2738104Z   system-images;android-17;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2738954Z   system-images;android-17;google_apis;x86                                        | 7                 | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2739794Z   system-images;android-18;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2740629Z   system-images;android-18;default;x86                                            | 4                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2741609Z   system-images;android-18;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2742459Z   system-images;android-18;google_apis;x86                                        | 6                 | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2743402Z   system-images;android-19;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2744222Z   system-images;android-19;default;x86                                            | 6                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2745072Z   system-images;android-19;google_apis;armeabi-v7a                                | 40                | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2745942Z   system-images;android-19;google_apis;x86                                        | 40                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2746797Z   system-images;android-21;android-tv;armeabi-v7a                                 | 3                 | Android TV ARM EABI v7a System Image                              
+build	Compilar APK	2026-12-07T23:23:06.2747652Z   system-images;android-21;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2748479Z   system-images;android-21;default;arm64-v8a                                      | 4                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2749462Z   system-images;android-21;default;armeabi-v7a                                    | 4                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2750296Z   system-images;android-21;default;x86                                            | 5                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2751108Z   system-images;android-21;default;x86_64                                         | 5                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2751965Z   system-images;android-21;google_apis;arm64-v8a                                  | 32                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2753029Z   system-images;android-21;google_apis;armeabi-v7a                                | 32                | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2753910Z   system-images;android-21;google_apis;x86                                        | 32                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2754765Z   system-images;android-21;google_apis;x86_64                                     | 32                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2755616Z   system-images;android-22;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2756445Z   system-images;android-22;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2757278Z   system-images;android-22;default;armeabi-v7a                                    | 2                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2758111Z   system-images;android-22;default;x86                                            | 6                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2759063Z   system-images;android-22;default;x86_64                                         | 6                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2759927Z   system-images;android-22;google_apis;arm64-v8a                                  | 26                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2760801Z   system-images;android-22;google_apis;armeabi-v7a                                | 26                | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2761663Z   system-images;android-22;google_apis;x86                                        | 26                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2762517Z   system-images;android-22;google_apis;x86_64                                     | 26                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2763475Z   system-images;android-23;android-tv;armeabi-v7a                                 | 12                | Android TV ARM EABI v7a System Image                              
+build	Compilar APK	2026-12-07T23:23:06.2764338Z   system-images;android-23;android-tv;x86                                         | 21                | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2765175Z   system-images;android-23;default;arm64-v8a                                      | 7                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2766013Z   system-images;android-23;default;armeabi-v7a                                    | 6                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2766981Z   system-images;android-23;default;x86                                            | 10                | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2778458Z   system-images;android-23;default;x86_64                                         | 10                | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2779548Z   system-images;android-23;google_apis;arm64-v8a                                  | 33                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2780452Z   system-images;android-23;google_apis;armeabi-v7a                                | 33                | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2781324Z   system-images;android-23;google_apis;x86                                        | 33                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2782158Z   system-images;android-23;google_apis;x86_64                                     | 33                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2783224Z   system-images;android-24;android-tv;x86                                         | 22                | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2784076Z   system-images;android-24;default;arm64-v8a                                      | 9                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2784896Z   system-images;android-24;default;armeabi-v7a                                    | 7                 | ARM EABI v7a System Image                                         
+build	Compilar APK	2026-12-07T23:23:06.2785711Z   system-images;android-24;default;x86                                            | 8                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2786505Z   system-images;android-24;default;x86_64                                         | 8                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2787346Z   system-images;android-24;google_apis;arm64-v8a                                  | 29                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2788427Z   system-images;android-24;google_apis;x86                                        | 27                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2789269Z   system-images;android-24;google_apis;x86_64                                     | 27                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2790143Z   system-images;android-24;google_apis_playstore;x86                              | 19                | Google Play Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2791006Z   system-images;android-25;android-tv;x86                                         | 16                | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2791869Z   system-images;android-25;android-wear;armeabi-v7a                               | 3                 | Android Wear ARM EABI v7a System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2792740Z   system-images;android-25;android-wear;x86                                       | 3                 | Android Wear Intel x86 Atom System Image                          
+build	Compilar APK	2026-12-07T23:23:06.2793677Z   system-images;android-25;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2794479Z   system-images;android-25;default;x86                                            | 1                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2795269Z   system-images;android-25;default;x86_64                                         | 1                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2796239Z   system-images;android-25;google_apis;arm64-v8a                                  | 20                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2797104Z   system-images;android-25;google_apis;armeabi-v7a                                | 18                | Google APIs ARM EABI v7a System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2797948Z   system-images;android-25;google_apis;x86                                        | 18                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2798788Z   system-images;android-25;google_apis;x86_64                                     | 18                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2799669Z   system-images;android-25;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2800546Z   system-images;android-26;android-tv;x86                                         | 14                | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2801383Z   system-images;android-26;android-wear;x86                                       | 4                 | Android Wear Intel x86 Atom System Image                          
+build	Compilar APK	2026-12-07T23:23:06.2802213Z   system-images;android-26;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2803208Z   system-images;android-26;default;x86                                            | 1                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2804033Z   system-images;android-26;default;x86_64                                         | 1                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2804888Z   system-images;android-26;google_apis;arm64-v8a                                  | 3                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2805878Z   system-images;android-26;google_apis;x86                                        | 16                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2806713Z   system-images;android-26;google_apis;x86_64                                     | 16                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2807579Z   system-images;android-26;google_apis_playstore;x86                              | 7                 | Google Play Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2808434Z   system-images;android-27;android-tv;x86                                         | 9                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2809258Z   system-images;android-27;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2810059Z   system-images;android-27;default;x86                                            | 1                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2810849Z   system-images;android-27;default;x86_64                                         | 1                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2811669Z   system-images;android-27;google_apis;arm64-v8a                                  | 3                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2812501Z   system-images;android-27;google_apis;x86                                        | 11                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2813587Z   system-images;android-27;google_apis_playstore;x86                              | 3                 | Google Play Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2814434Z   system-images;android-28;android-tv;x86                                         | 10                | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2815266Z   system-images;android-28;android-wear;x86                                       | 9                 | Wear OS Intel x86 Atom System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2816081Z   system-images;android-28;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2816875Z   system-images;android-28;default;x86                                            | 4                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2817671Z   system-images;android-28;default;x86_64                                         | 4                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2818496Z   system-images;android-28;google_apis;arm64-v8a                                  | 2                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2819334Z   system-images;android-28;google_apis;x86                                        | 12                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2820159Z   system-images;android-28;google_apis;x86_64                                     | 11                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2821026Z   system-images;android-28;google_apis_playstore;arm64-v8a                        | 2                 | Google ARM64-V8a Play ARM 64 v8a System Image                     
+build	Compilar APK	2026-12-07T23:23:06.2821924Z   system-images;android-28;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2822892Z   system-images;android-28;google_apis_playstore;x86_64                           | 8                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2823884Z   system-images;android-29;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2824699Z   system-images;android-29;default;arm64-v8a                                      | 8                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2825497Z   system-images;android-29;default;x86                                            | 8                 | Intel x86 Atom System Image                                       
+build	Compilar APK	2026-12-07T23:23:06.2826296Z   system-images;android-29;default;x86_64                                         | 8                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2827129Z   system-images;android-29;google_apis;arm64-v8a                                  | 13                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2827972Z   system-images;android-29;google_apis;x86                                        | 13                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2828800Z   system-images;android-29;google_apis;x86_64                                     | 13                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2829661Z   system-images;android-29;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2830549Z   system-images;android-29;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2831593Z   system-images;android-29;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2832455Z   system-images;android-30;android-tv;x86                                         | 4                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2833408Z   system-images;android-30;android-wear-cn;arm64-v8a                              | 12                | China version of Wear OS 3 ARM 64 v8a System Image                
+build	Compilar APK	2026-12-07T23:23:06.2834280Z   system-images;android-30;android-wear-cn;x86                                    | 12                | China version of Wear OS 3 Intel x86 Atom System Image            
+build	Compilar APK	2026-12-07T23:23:06.2835136Z   system-images;android-30;android-wear;arm64-v8a                                 | 12                | Wear OS 3 ARM 64 v8a System Image                                 
+build	Compilar APK	2026-12-07T23:23:06.2835971Z   system-images;android-30;android-wear;x86                                       | 12                | Wear OS 3 Intel x86 Atom System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2836797Z   system-images;android-30;aosp_atd;arm64-v8a                                     | 2                 | AOSP ATD ARM 64 v8a System Image                                  
+build	Compilar APK	2026-12-07T23:23:06.2837603Z   system-images;android-30;aosp_atd;x86                                           | 1                 | AOSP ATD Intel x86 Atom System Image                              
+build	Compilar APK	2026-12-07T23:23:06.2838399Z   system-images;android-30;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2839211Z   system-images;android-30;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2840016Z   system-images;android-30;default;x86_64                                         | 11                | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2840964Z   system-images;android-30;google-tv;x86                                          | 4                 | Google TV Intel x86 Atom System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2841796Z   system-images;android-30;google_apis;arm64-v8a                                  | 16                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2842640Z   system-images;android-30;google_apis;x86                                        | 16                | Google APIs Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2843601Z   system-images;android-30;google_apis;x86_64                                     | 16                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2844495Z   system-images;android-30;google_apis_playstore;arm64-v8a                        | 10                | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2845404Z   system-images;android-30;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2846290Z   system-images;android-30;google_apis_playstore;x86_64                           | 10                | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2847160Z   system-images;android-30;google_atd;arm64-v8a                                   | 2                 | Google APIs ATD ARM 64 v8a System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2848000Z   system-images;android-30;google_atd;x86                                         | 1                 | Google APIs ATD Intel x86 Atom System Image                       
+build	Compilar APK	2026-12-07T23:23:06.2848964Z   system-images;android-30;google_atd;x86_64                                      | 2                 | Google APIs ATD Intel x86_64 Atom System Image                    
+build	Compilar APK	2026-12-07T23:23:06.2849800Z   system-images;android-31;android-tv;arm64-v8a                                   | 4                 | Android TV ARM 64 v8a System Image                                
+build	Compilar APK	2026-12-07T23:23:06.2850637Z   system-images;android-31;android-tv;x86                                         | 4                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2851465Z   system-images;android-31;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 v8a System Image                                  
+build	Compilar APK	2026-12-07T23:23:06.2852280Z   system-images;android-31;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2853195Z   system-images;android-31;default;arm64-v8a                                      | 4                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2853995Z   system-images;android-31;default;x86_64                                         | 5                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2854817Z   system-images;android-31;google-tv;arm64-v8a                                    | 4                 | Google TV ARM 64 v8a System Image                                 
+build	Compilar APK	2026-12-07T23:23:06.2855633Z   system-images;android-31;google-tv;x86                                          | 4                 | Google TV Intel x86 Atom System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2856466Z   system-images;android-31;google_apis;arm64-v8a                                  | 11                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2857303Z   system-images;android-31;google_apis;x86_64                                     | 14                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2858171Z   system-images;android-31;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2859219Z   system-images;android-31;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2860087Z   system-images;android-31;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 v8a System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2860920Z   system-images;android-31;google_atd;x86_64                                      | 2                 | Google APIs ATD Intel x86_64 Atom System Image                    
+build	Compilar APK	2026-12-07T23:23:06.2861769Z   system-images;android-32;android-desktop;arm64-v8a                              | 5                 | Desktop ARM 64 v8a System Image                                   
+build	Compilar APK	2026-12-07T23:23:06.2862674Z   system-images;android-32;android-desktop;x86_64                                 | 5                 | Desktop Intel x86_64 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2863620Z   system-images;android-32;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 v8a System Image                                  
+build	Compilar APK	2026-12-07T23:23:06.2864450Z   system-images;android-32;aosp_atd;x86_64                                        | 1                 | AOSP ATD Intel x86_64 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2865260Z   system-images;android-32;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2866061Z   system-images;android-32;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2867024Z   system-images;android-32;google_apis;arm64-v8a                                  | 8                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2867869Z   system-images;android-32;google_apis;x86_64                                     | 8                 | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2868740Z   system-images;android-32;google_apis_playstore;arm64-v8a                        | 4                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2869628Z   system-images;android-32;google_apis_playstore;x86_64                           | 4                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2870489Z   system-images;android-32;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 v8a System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2871325Z   system-images;android-32;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
+build	Compilar APK	2026-12-07T23:23:06.2872204Z   system-images;android-33-ext5;google_apis_playstore;arm64-v8a                   | 2                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2873221Z   system-images;android-33-ext5;google_apis_playstore;x86_64                      | 2                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2874239Z   system-images;android-33;android-automotive-distant-display-playstore;arm64-v8a | 2                 | Automotive Distant Display with Google Play arm64-v8a System Image
+build	Compilar APK	2026-12-07T23:23:06.2875336Z   system-images;android-33;android-automotive-distant-display-playstore;x86_64    | 2                 | Automotive Distant Display with Google Play x86_64 System Image   
+build	Compilar APK	2026-12-07T23:23:06.2876350Z   system-images;android-33;android-automotive;arm64-v8a                           | 5                 | Android Automotive with Google APIs arm64-v8a System Image        
+build	Compilar APK	2026-12-07T23:23:06.2877403Z   system-images;android-33;android-automotive;x86_64                              | 5                 | Android Automotive with Google APIs x86_64 System Image           
+build	Compilar APK	2026-12-07T23:23:06.2878332Z   system-images;android-33;android-desktop;arm64-v8a                              | 4                 | Desktop ARM 64 v8a System Image                                   
+build	Compilar APK	2026-12-07T23:23:06.2879209Z   system-images;android-33;android-desktop;x86_64                                 | 4                 | Desktop Intel x86_64 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2880068Z   system-images;android-33;android-tv;arm64-v8a                                   | 5                 | Android TV ARM 64 v8a System Image                                
+build	Compilar APK	2026-12-07T23:23:06.2880904Z   system-images;android-33;android-tv;x86                                         | 5                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2881743Z   system-images;android-33;android-wear;arm64-v8a                                 | 4                 | Wear OS 4 ARM 64 v8a System Image                                 
+build	Compilar APK	2026-12-07T23:23:06.2882579Z   system-images;android-33;android-wear;x86_64                                    | 4                 | Wear OS 4 Intel x86_64 Atom System Image                          
+build	Compilar APK	2026-12-07T23:23:06.2883518Z   system-images;android-33;aosp_atd;arm64-v8a                                     | 2                 | AOSP ATD ARM 64 v8a System Image                                  
+build	Compilar APK	2026-12-07T23:23:06.2884337Z   system-images;android-33;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2885298Z   system-images;android-33;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2886110Z   system-images;android-33;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2886940Z   system-images;android-33;google-tv;arm64-v8a                                    | 5                 | Google TV ARM 64 v8a System Image                                 
+build	Compilar APK	2026-12-07T23:23:06.2887762Z   system-images;android-33;google-tv;x86                                          | 5                 | Google TV Intel x86 Atom System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2888597Z   system-images;android-33;google_apis;arm64-v8a                                  | 17                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2889449Z   system-images;android-33;google_apis;x86_64                                     | 17                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2890320Z   system-images;android-33;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2891226Z   system-images;android-33;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2892096Z   system-images;android-33;google_atd;arm64-v8a                                   | 2                 | Google APIs ATD ARM 64 v8a System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2893035Z   system-images;android-33;google_atd;x86_64                                      | 2                 | Google APIs ATD Intel x86_64 Atom System Image                    
+build	Compilar APK	2026-12-07T23:23:06.2893926Z   system-images;android-34-ext10;google_apis_playstore;arm64-v8a                  | 2                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2894866Z   system-images;android-34-ext10;google_apis_playstore;x86_64                     | 2                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2895946Z   system-images;android-34-ext11;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2896874Z   system-images;android-34-ext11;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2897797Z   system-images;android-34-ext12;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2898720Z   system-images;android-34-ext12;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2899654Z   system-images;android-34-ext8;google_apis_playstore;arm64-v8a                   | 2                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2900591Z   system-images;android-34-ext8;google_apis_playstore;x86_64                      | 2                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2901560Z   system-images;android-34-ext9;android-automotive-playstore;arm64-v8a            | 5                 | Android Automotive with Google Play arm64-v8a System Image        
+build	Compilar APK	2026-12-07T23:23:06.2902573Z   system-images;android-34-ext9;android-automotive-playstore;x86_64               | 5                 | Android Automotive with Google Play x86_64 System Image           
+build	Compilar APK	2026-12-07T23:23:06.2903651Z   system-images;android-34-ext9;android-automotive;arm64-v8a                      | 6                 | Android Automotive with Google APIs arm64-v8a System Image        
+build	Compilar APK	2026-12-07T23:23:06.2905500Z   system-images;android-34-ext9;android-automotive;x86_64                         | 6                 | Android Automotive with Google APIs x86_64 System Image           
+build	Compilar APK	2026-12-07T23:23:06.2907015Z   system-images;android-34;android-desktop;arm64-v8a                              | 1                 | Desktop ARM 64 v8a System Image                                   
+build	Compilar APK	2026-12-07T23:23:06.2908420Z   system-images;android-34;android-desktop;x86_64                                 | 1                 | Desktop Intel x86_64 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2909768Z   system-images;android-34;android-tv;arm64-v8a                                   | 3                 | Android TV ARM 64 v8a System Image                                
+build	Compilar APK	2026-12-07T23:23:06.2911112Z   system-images;android-34;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2912464Z   system-images;android-34;android-wear;arm64-v8a                                 | 1                 | Wear OS 5 ARM 64 v8a System Image                                 
+build	Compilar APK	2026-12-07T23:23:06.2914033Z   system-images;android-34;android-wear;x86_64                                    | 1                 | Wear OS 5 Intel x86_64 Atom System Image                          
+build	Compilar APK	2026-12-07T23:23:06.2915379Z   system-images;android-34;aosp_atd;arm64-v8a                                     | 2                 | AOSP ATD ARM 64 v8a System Image                                  
+build	Compilar APK	2026-12-07T23:23:06.2916679Z   system-images;android-34;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2917973Z   system-images;android-34;default;arm64-v8a                                      | 4                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2919336Z   system-images;android-34;default;x86_64                                         | 4                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2920862Z   system-images;android-34;google-tv;arm64-v8a                                    | 3                 | Google TV ARM 64 v8a System Image                                 
+build	Compilar APK	2026-12-07T23:23:06.2922186Z   system-images;android-34;google-tv;x86                                          | 3                 | Google TV Intel x86 Atom System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2923693Z   system-images;android-34;google_apis;arm64-v8a                                  | 14                | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2925041Z   system-images;android-34;google_apis;x86_64                                     | 14                | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2926447Z   system-images;android-34;google_apis_playstore;arm64-v8a                        | 14                | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2927835Z   system-images;android-34;google_apis_playstore;x86_64                           | 14                | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2929180Z   system-images;android-34;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2930509Z   system-images;android-34;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
+build	Compilar APK	2026-12-07T23:23:06.2931952Z   system-images;android-35-ext14;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2933758Z   system-images;android-35-ext14;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2935262Z   system-images;android-35-ext15;android-automotive-playstore;arm64-v8a           | 5                 | Android Automotive with Google Play arm64-v8a System Image        
+build	Compilar APK	2026-12-07T23:23:06.2936781Z   system-images;android-35-ext15;android-automotive-playstore;x86_64              | 5                 | Android Automotive with Google Play x86_64 System Image           
+build	Compilar APK	2026-12-07T23:23:06.2938273Z   system-images;android-35-ext15;android-automotive;arm64-v8a                     | 5                 | Android Automotive with Google APIs arm64-v8a System Image        
+build	Compilar APK	2026-12-07T23:23:06.2939727Z   system-images;android-35-ext15;android-automotive;x86_64                        | 5                 | Android Automotive with Google APIs x86_64 System Image           
+build	Compilar APK	2026-12-07T23:23:06.2941127Z   system-images;android-35-ext15;android-wear;arm64-v8a                           | 1                 | Wear OS 5.1 ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2942482Z   system-images;android-35-ext15;android-wear;x86_64                              | 1                 | Wear OS 5.1 Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2944050Z   system-images;android-35-ext15;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2945428Z   system-images;android-35-ext15;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2946871Z   system-images;android-35-ext15;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2948300Z   system-images;android-35-ext15;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2949621Z   system-images;android-35;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 System Image                                      
+build	Compilar APK	2026-12-07T23:23:06.2951102Z   system-images;android-35;aosp_atd;x86_64                                        | 1                 | AOSP ATD Intel x86_64 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2952333Z   system-images;android-35;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2953852Z   system-images;android-35;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2955144Z   system-images;android-35;google_apis;arm64-v8a                                  | 9                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2956421Z   system-images;android-35;google_apis;x86_64                                     | 9                 | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2957721Z   system-images;android-35;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2959036Z   system-images;android-35;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2960361Z   system-images;android-35;google_apis_playstore_ps16k;arm64-v8a                  | 5                 | 16 KB Page Size Google Play ARM 64 v8a System Image               
+build	Compilar APK	2026-12-07T23:23:06.2961699Z   system-images;android-35;google_apis_playstore_ps16k;x86_64                     | 5                 | 16 KB Page Size Google Play Intel x86_64 Atom System Image        
+build	Compilar APK	2026-12-07T23:23:06.2963358Z   system-images;android-35;google_apis_ps16k;arm64-v8a                            | 5                 | 16 KB Page Size Google APIs ARM 64 v8a System Image               
+build	Compilar APK	2026-12-07T23:23:06.2964677Z   system-images;android-35;google_apis_ps16k;x86_64                               | 5                 | 16 KB Page Size Google APIs Intel x86_64 Atom System Image        
+build	Compilar APK	2026-12-07T23:23:06.2965938Z   system-images;android-35;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2967182Z   system-images;android-35;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
+build	Compilar APK	2026-12-07T23:23:06.2968448Z   system-images;android-36-ext18;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2969748Z   system-images;android-36-ext18;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2971143Z   system-images;android-36-ext18;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2972491Z   system-images;android-36-ext18;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2974051Z   system-images;android-36-ext19;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2975380Z   system-images;android-36-ext19;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2976709Z   system-images;android-36-ext19;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2978292Z   system-images;android-36-ext19;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.2979595Z   system-images;android-36;android-tv;arm64-v8a                                   | 4                 | Android TV ARM 64 v8a System Image                                
+build	Compilar APK	2026-12-07T23:23:06.2980856Z   system-images;android-36;android-tv;x86                                         | 4                 | Android TV Intel x86 Atom System Image                            
+build	Compilar APK	2026-12-07T23:23:06.2982088Z   system-images;android-36;android-tv;x86_64                                      | 4                 | Android TV Intel x86_64 Atom System Image                         
+build	Compilar APK	2026-12-07T23:23:06.2983537Z   system-images;android-36;android-wear-signed;arm64-v8a                          | 1                 | Wear OS 6.0 ARM 64 v8a System Image (signed)                      
+build	Compilar APK	2026-12-07T23:23:06.2984848Z   system-images;android-36;android-wear-signed;x86_64                             | 1                 | Wear OS 6.0 Intel x86_64 Atom System Image (signed)               
+build	Compilar APK	2026-12-07T23:23:06.2986113Z   system-images;android-36;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 System Image                                      
+build	Compilar APK	2026-12-07T23:23:06.2987329Z   system-images;android-36;aosp_atd;x86_64                                        | 1                 | AOSP ATD Intel x86_64 Atom System Image                           
+build	Compilar APK	2026-12-07T23:23:06.2988546Z   system-images;android-36;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+build	Compilar APK	2026-12-07T23:23:06.2989987Z   system-images;android-36;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
+build	Compilar APK	2026-12-07T23:23:06.2991261Z   system-images;android-36;google-tv-ps16k;arm64-v8a                              | 4                 | 16 KB Page Size Google TV ARM 64 v8a System Image                 
+build	Compilar APK	2026-12-07T23:23:06.2992664Z   system-images;android-36;google-tv-ps16k;x86_64                                 | 4                 | 16 KB Page Size Google TV Intel x86_64 Atom System Image          
+build	Compilar APK	2026-12-07T23:23:06.2994169Z   system-images;android-36;google-tv;arm64-v8a                                    | 4                 | Google TV ARM 64 v8a System Image                                 
+build	Compilar APK	2026-12-07T23:23:06.2995406Z   system-images;android-36;google-tv;x86                                          | 4                 | Google TV Intel x86 Atom System Image                             
+build	Compilar APK	2026-12-07T23:23:06.2996649Z   system-images;android-36;google-tv;x86_64                                       | 4                 | Google TV Intel x86_64 Atom System Image                          
+build	Compilar APK	2026-12-07T23:23:06.2997925Z   system-images;android-36;google_apis;arm64-v8a                                  | 7                 | Google APIs ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.2999202Z   system-images;android-36;google_apis;x86_64                                     | 7                 | Google APIs Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.3000495Z   system-images;android-36;google_apis_playstore;arm64-v8a                        | 7                 | Google Play ARM 64 v8a System Image                               
+build	Compilar APK	2026-12-07T23:23:06.3001825Z   system-images;android-36;google_apis_playstore;x86_64                           | 7                 | Google Play Intel x86_64 Atom System Image                        
+build	Compilar APK	2026-12-07T23:23:06.3003355Z   system-images;android-36;google_apis_playstore_ps16k;arm64-v8a                  | 7                 | 16 KB Page Size Google Play ARM 64 v8a System Image               
+build	Compilar APK	2026-12-07T23:23:06.3004739Z   system-images;android-36;google_apis_playstore_ps16k;x86_64                     | 7                 | 16 KB Page Size Google Play Intel x86_64 Atom System Image        
+build	Compilar APK	2026-12-07T23:23:06.3006275Z   system-images;android-36;google_apis_ps16k;arm64-v8a                            | 7                 | 16 KB Page Size Google APIs ARM 64 v8a System Image               
+build	Compilar APK	2026-12-07T23:23:06.3007566Z   system-images;android-36;google_apis_ps16k;x86_64                               | 7                 | 16 KB Page Size Google APIs Intel x86_64 Atom System Image        
+build	Compilar APK	2026-12-07T23:23:06.3008831Z   system-images;android-36;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 System Image                               
+build	Compilar APK	2026-12-07T23:23:06.3010080Z   system-images;android-36;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
+build	Compilar APK	2026-12-07T23:23:06.3010668Z 
+build	Compilar APK	2026-12-07T23:23:07.8804106Z Loading package information...                                                  
+build	Compilar APK	2026-12-07T23:23:07.9043684Z Loading local repository...                                                     
+build	Compilar APK	2026-12-07T23:23:07.9056061Z [                                       ] 3% Loading local repository...        
+build	Compilar APK	2026-12-07T23:23:07.9103327Z [                                       ] 3% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.3307197Z [=                                      ] 3% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.4430978Z [=                                      ] 4% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.5102167Z [=                                      ] 5% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.5686184Z [==                                     ] 5% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.6414128Z [==                                     ] 6% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.7074033Z [==                                     ] 7% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.7083341Z [===                                    ] 8% Fetch remote repository...         
+build	Compilar APK	2026-12-07T23:23:08.7325606Z [===                                    ] 8% Computing updates...               
+build	Compilar APK	2026-12-07T23:23:08.7326453Z [===                                    ] 10% Computing updates...              
+build	Compilar APK	2026-12-07T23:23:08.7327573Z                                                                                 
+build	Compilar APK	2026-12-07T23:23:08.7328568Z Warning: Failed to find package build-tools;38.0.0rc1
+build	Compilar APK	2026-12-07T23:23:08.8560310Z [===                                    ] 10% Computing updates...              
+build	Compilar APK	2026-12-07T23:23:08.8563592Z ^[[0m^[[1;30m# Run (expect) ['/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager', '--sdk_root=/home/runner/.buildozer/android/platform/android-sdk', 'build-tools;38.0.0rc1']^[[0m
+build	Compilar APK	2026-12-07T23:23:08.8566231Z ^[[0m^[[1;30m# Cwd /home/runner/.buildozer/android/platform/android-sdk^[[0m
+build	Compilar APK	2026-12-07T23:23:08.8567443Z ^[[0m^[[1;30m# Check that aidl can be executed^[[0m
+build	Compilar APK	2026-12-07T23:23:08.8568763Z ^[[0m^[[1;30m# build-tools folder not found /home/runner/.buildozer/android/platform/android-sdk/build-tools^[[0m
+build	Compilar APK	2026-12-07T23:23:08.8569953Z ^[[0m^[[1;30m# Search for Aidl^[[0m
+build	Compilar APK	2026-12-07T23:23:08.8570726Z ^[[0m^[[1;31m# Aidl not found, please install it.^[[0m
+build	Compilar APK	2026-12-07T23:23:08.8766577Z ##[error]Process completed with exit code 1.
