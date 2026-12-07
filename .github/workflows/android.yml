@@ -31,6 +31,20 @@ jobs:
             zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev \
             libssl-dev build-essential ccache libltdl-dev
 
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Instalar build-tools, plataforma e NDK
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "build-tools;34.0.0" "platforms;android-33" "ndk;25.2.9519653"
+          ls "$ANDROID_HOME/build-tools"
+
+      - name: Apontar o buildozer pro SDK e NDK
+        run: |
+          sed -i "s|^\[app\]|[app]\nandroid.sdk_path = $ANDROID_HOME\nandroid.ndk_path = $ANDROID_HOME/ndk/25.2.9519653\nandroid.skip_update = True|" buildozer.spec
+          head -6 buildozer.spec
+
       - name: Instalar buildozer
         run: |
           python -m pip install --upgrade pip
@@ -39,9 +53,7 @@ jobs:
       - name: Cache do buildozer
         uses: actions/cache@v4
         with:
-          path: |
-            ~/.buildozer
-            .buildozer
+          path: .buildozer
           key: buildozer-${{ hashFiles('buildozer.spec') }}
 
       - name: Compilar APK
