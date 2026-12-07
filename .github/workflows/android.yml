@@ -45,6 +45,11 @@ jobs:
           SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
           sed -i "s|^\[app\]|[app]\nandroid.sdk_path = $SDK\nandroid.ndk_path = $SDK/ndk/25.2.9519653\nandroid.skip_update = True|" buildozer.spec
           head -6 buildozer.spec
+          # buildozer procura o sdkmanager no caminho antigo (tools/bin): cria atalho
+          SDKM=$(find "$SDK/cmdline-tools" -name sdkmanager -type f | head -1)
+          sudo mkdir -p "$SDK/tools/bin"
+          sudo ln -sf "$SDKM" "$SDK/tools/bin/sdkmanager"
+          ls -la "$SDK/tools/bin"
 
       - name: Instalar buildozer
         run: |

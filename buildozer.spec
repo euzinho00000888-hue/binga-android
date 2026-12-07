@@ -27,6 +27,9 @@ android.archs = arm64-v8a
 android.accept_sdk_license = True
 android.allow_backup = False
 
+# versao estavel do python-for-android (combina com o NDK 25)
+p4a.branch = v2024.01.21
+
 [buildozer]
 log_level = 2
 warn_on_root = 1
