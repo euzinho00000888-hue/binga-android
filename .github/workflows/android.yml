@@ -31,18 +31,19 @@ jobs:
             zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev \
             libssl-dev build-essential ccache libltdl-dev
 
-      - name: Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Instalar build-tools, plataforma e NDK
+      - name: Instalar build-tools, plataforma e NDK (SDK ja vem no runner)
         run: |
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "build-tools;34.0.0" "platforms;android-33" "ndk;25.2.9519653"
-          ls "$ANDROID_HOME/build-tools"
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKM=$(find "$SDK/cmdline-tools" -name sdkmanager -type f | head -1)
+          echo "sdkmanager: $SDKM"
+          yes | sudo -E "$SDKM" --sdk_root="$SDK" --licenses > /dev/null || true
+          sudo -E "$SDKM" --sdk_root="$SDK" "build-tools;34.0.0" "platforms;android-33" "ndk;25.2.9519653"
+          ls "$SDK/build-tools"
 
       - name: Apontar o buildozer pro SDK e NDK
         run: |
-          sed -i "s|^\[app\]|[app]\nandroid.sdk_path = $ANDROID_HOME\nandroid.ndk_path = $ANDROID_HOME/ndk/25.2.9519653\nandroid.skip_update = True|" buildozer.spec
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          sed -i "s|^\[app\]|[app]\nandroid.sdk_path = $SDK\nandroid.ndk_path = $SDK/ndk/25.2.9519653\nandroid.skip_update = True|" buildozer.spec
           head -6 buildozer.spec
 
       - name: Instalar buildozer
