@@ -1,0 +1,5 @@
+__pycache__/
+.buildozer/
+bin/
+*.apk
+config.json
